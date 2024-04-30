@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, Input } from "@angular/core";
 
 @Component({
-  selector: 'app-header-page',
+  selector: "app-header-page",
   standalone: true,
   imports: [],
-  templateUrl: './header-page.component.html',
-  styleUrl: './header-page.component.css'
+  templateUrl: "./header-page.component.html",
+  styleUrl: "./header-page.component.css",
 })
 export class HeaderPageComponent {
-
+  @Input() title!: any;
+  @Input() father!: any;
 }
