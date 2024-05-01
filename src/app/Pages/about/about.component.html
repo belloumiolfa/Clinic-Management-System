@@ -96,10 +96,9 @@
     <div class="changing-one__inner">
       <p class="changing-one__sub-title">Roundup of Standout Projects</p>
       <h2 class="changing-one__title">
-        Qrowd is Changing the Way <br />
-        New Ideas Come to Life
+        Trouvons un rendez-vous  <br> approprié pour vous
       </h2>
-      <a href="project-details.html" class="thm-btn">Start a Project</a>
+      <a [routerLink]="'/appointment'" class="thm-btn">Prise de rendez-vous</a>
     </div>
   </div>
 </section>
@@ -190,7 +189,9 @@
     <div  >
       <owl-carousel-o [options]="teamOptions">
         <ng-template carouselSlide *ngFor="let item of team" >      
-          <div class="  wow fadeInUp" data-wow-delay="100ms" style="margin: 5px;">
+          <div class="  wow fadeInUp"             
+          [attr.data-wow-delay]="item.delay+'ms'"
+          style="margin: 5px;">
           <!--Team One Single Start-->
           <div class="team-one__single">
             <div class="team-one__img">

@@ -1,6 +1,7 @@
 export const postes = [
   {
     id: "1",
+    delay:100,
     image1: "assets/images/blog/blog1.png",
     imageDetail:'assets/images/blog/blog1-detail.png',
     date: "Nov 11 2023",
@@ -61,6 +62,7 @@ export const postes = [
 
   {
     id: "2",
+    delay:200,
     image1: "assets/images/blog/blog2.png",
     imageDetail:'assets/images/blog/blog2-detail.png',
     date: "Nov 11 2023",
@@ -104,6 +106,7 @@ export const postes = [
   },
   {
     id: "3",
+    delay:300,
     image1: "assets/images/blog/blog3.png",
     imageDetail:'assets/images/blog/blog3-detail.png',
     date: "Nov 11 2023",

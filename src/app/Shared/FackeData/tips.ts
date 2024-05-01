@@ -1,6 +1,7 @@
 export const tips = [
   {
     id: 2,
+    delay:100,
     title: "Intégrez la Soie Dentaire dans Votre Quotidien",
     steps: [
       "Utilisez de la soie dentaire ou des brossettes interdentaires quotidiennement pour éliminer la plaque entre les dents.",
@@ -16,6 +17,7 @@ export const tips = [
   },
   {
     id: 1,
+    delay:100,
     title: "  Routine de Brossage Rigoureuse",
     steps: [
       "Utilisez un dentifrice anti-carie, (au fluor)  pour aider à renforcer vos dents. ",
@@ -31,6 +33,7 @@ export const tips = [
   },
   {
     id: 3,
+    delay:100,
     title: "Dentifrice et bain de bouche",
     subTitle: "Choix d'un dentifrice et bain de bouche",
     steps: [
@@ -46,6 +49,7 @@ export const tips = [
   },
   {
     id: 4,
+    delay:100,
     title: "Faites des Choix Alimentaires Sains",
     steps: [
       "Limitez la consommation d'aliments riches en sucre et d'hydrates de carbone, car ils favorisent le développement de caries.",
@@ -60,6 +64,7 @@ export const tips = [
   },
   {
     id: 5,
+    delay:100,
     title: "Visites Régulières Chez le Dentiste",
     steps: [
       "Planifiez des visites régulières chez votre dentiste, au moins une fois par an, pour des contrôles, des nettoyages professionnels et des conseils personnalisés.",

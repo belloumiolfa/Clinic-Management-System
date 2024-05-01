@@ -1,6 +1,7 @@
 <div class="news-sidebar__content">
     <div class="news-sidebar__single"             
-    *ngFor="let item of posts"
+    *ngFor="let item of posts" class="wow fadeInLeft"
+    [attr.data-wow-delay]="item.delay+'ms'"
     >
         <div class="news-sidebar__img">
             <img [src]="item.imageDetail" alt="">

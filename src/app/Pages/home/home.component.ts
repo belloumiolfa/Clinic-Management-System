@@ -20,11 +20,15 @@ import lgshare from "lightgallery/plugins/share";
 import lgpager from "lightgallery/plugins/pager";
 import { BeforeSlideDetail } from "lightgallery/lg-events";
 import { postes } from "../../Shared/FackeData/blogPostes";
-
+ 
 @Component({
   selector: "app-home",
   standalone: true,
-  imports: [CommonModule, RouterModule, CarouselModule, LightgalleryModule],
+  imports: [CommonModule, 
+    RouterModule, 
+    CarouselModule, 
+    LightgalleryModule,
+     ],
   templateUrl: "./home.component.html",
   styleUrl: "./home.component.css",
 })
@@ -36,6 +40,8 @@ export class HomeComponent {
   tips = tips.slice(2);
   gallery = gallery.slice(0, 5);
   posts = postes.filter((post) => post.latest === true);
+
+
 
   brandOptions: OwlOptions = {
     loop: true,
@@ -115,10 +121,7 @@ export class HomeComponent {
       pager: false,
     },
   };
-  /**
-   *
-   * @param detail
-   */
+  
   onBeforeSlide = (detail: BeforeSlideDetail): void => {
     const { index, prevIndex } = detail;
     console.log(index, prevIndex);

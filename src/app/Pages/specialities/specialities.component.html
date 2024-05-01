@@ -45,8 +45,10 @@
         <div class="row filter-layout masonary-layout">
           <!--Project One Single Start-->
           <div
-            class="col-xl-4 col-lg-6 col-md-6 filter-item design video"
-            *ngFor="let item of departments"
+            class="col-xl-4 col-lg-6 col-md-6 filter-item design video wow fadeInUp"
+            *ngFor="let item of departments"             
+            [attr.data-wow-delay]="item.delay+'ms'"
+
           >
             <div class="project-one__single">
               <div class="project-one__img-box">

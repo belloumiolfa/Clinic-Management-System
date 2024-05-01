@@ -1,6 +1,7 @@
 export const doctors = [
   {
     id: '1',
+    delay:100,
     title: '',
     fullName: 'Monica CACAU',
     speciality: 'Assistante Dentaire',
@@ -12,6 +13,7 @@ export const doctors = [
   },
   {
     id: '2',
+    delay:200,
     title: '',
     fullName: 'Mihaela ACINTE',
     speciality: 'Assistante Dentaire',
@@ -23,6 +25,7 @@ export const doctors = [
   },
   {
     id: '3',
+    delay:300,
     title: '',
     fullName: 'Oana Raluca VOICU',
     speciality: 'Assistante Dentaire',
@@ -34,6 +37,7 @@ export const doctors = [
   },
 /*   {
     id: '4',
+    delay:400,
     title: '',
     fullName: 'Ikrame ZIANI',
     speciality: 'Assistante Stagiaire',
@@ -45,6 +49,7 @@ export const doctors = [
   }, */
   {
     id: '5',
+    delay:400,
     title: '',
     fullName: 'Ana Simona CALIMAN',
     speciality: 'Assistante Dentaire',
@@ -56,6 +61,7 @@ export const doctors = [
   },
   {
     id: '6',
+    delay:500,
     title: 'Dr.',
     fullName: ' Malek CHENITI',
     speciality: 'Dentiste généraliste',
@@ -67,6 +73,7 @@ export const doctors = [
   },
   {
     id: '7',
+    delay:600,
     title: 'Dr.',
     fullName: 'Amine JMOUR ',
     speciality: 'Dentiste généraliste',
@@ -78,6 +85,7 @@ export const doctors = [
   },
   {
     id: '8',
+    delay:700,
     title: 'Dr.',
     fullName: ' Christina KIM TRAN',
     speciality: 'Dentiste généraliste',
@@ -89,6 +97,7 @@ export const doctors = [
   },
   {
     id: '9',
+    delay:800,
     title: 'Dr.',
     fullName: 'Farid KHETTAB',
     speciality: 'Dentiste généraliste',
@@ -100,6 +109,7 @@ export const doctors = [
   },
   {
     id: '10',
+    delay:900,
     title: 'Dr.',
     fullName: 'Slim BEN HASSOUNA ',
     speciality: 'Dentiste généraliste',
@@ -111,6 +121,7 @@ export const doctors = [
   },
   {
     id: '11',
+    delay:1000,
     title: 'Dr.',
     fullName: 'Ahmed KHAYATI ',
     speciality: 'Dentiste généraliste',
@@ -121,7 +132,8 @@ export const doctors = [
       'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
   },
   {
-    id: '12',
+    id: '17',
+    delay:1100,
     title: 'Dr.',
     fullName: 'Wael HSINI ',
     speciality: 'Dentiste généraliste',
@@ -133,6 +145,7 @@ export const doctors = [
   },
   {
     id: '12',
+    delay:1200,
     title: 'Dr.',
     fullName: 'Karim BEN SALEM ',
     speciality: 'Dentiste généraliste',
@@ -144,6 +157,7 @@ export const doctors = [
   },
   {
     id: '14',
+    delay:1300,
     title: 'Dr.',
     fullName: 'Lamiaa EL ABBASSI',
     speciality: 'Dentiste généraliste',
@@ -155,6 +169,7 @@ export const doctors = [
   },
   {
     id: '15',
+    delay:1400,
     title: 'Dr.',
     fullName: 'Saifeddine MOUELHI ',
     speciality: 'Spécialiste ODF',
@@ -166,6 +181,7 @@ export const doctors = [
   },
   {
     id: '16',
+    delay:1500,
     title: 'Dr.',
     fullName: 'Andrei BOURSCHEIT ',
     speciality: 'Implantologue',
@@ -177,6 +193,7 @@ export const doctors = [
   },
   {
     id: '17',
+    delay:1600,
     title: '',
     fullName: 'Ourdia',
     speciality: 'Assistante Dentaire',

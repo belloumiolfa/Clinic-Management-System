@@ -416,7 +416,7 @@
           <div
             *ngFor="let item of soins"
             class="col-xl-2 col-lg-4 col-md-6 wow fadeInLeft"
-            data-wow-delay="100ms"
+            [attr.data-wow-delay]="item.delay+'ms'"
           >
             <div class="categories-two__single">
               <div class="categories-two__icon">
@@ -447,7 +447,7 @@
     data-speed="0.2"
     data-imgPosition="50% 0%"
     style="
-      background-image: url(assets/images/backgrounds/creator-funded-bg.jpg);
+      background-image: url(assets/images/backgrounds/call-to-action.png);
     "
   ></div>
   <div class="container">
@@ -570,7 +570,8 @@
           class="col-xl-4 col-lg-6 col-md-6 filter-item design video"
           *ngFor="let item of departments"
         >
-          <div class="project-one__single">
+          <div class="project-one__single wow fadeInUp"             [attr.data-wow-delay]="item.delay+'ms'"
+          >
             <div class="project-one__img-box">
               <div class="project-one__img">
                 <img [src]="item.image" alt="" />
@@ -652,7 +653,7 @@
       <div
         *ngFor="let item of soins"
         class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp"
-        data-wow-delay="100ms"
+        [attr.data-wow-delay]="item.delay+'ms'"
         style="height: 364px; margin-top: 20px"
       >
         <div class="services-one__single" style="height: 364px">
@@ -780,9 +781,9 @@
             <div class="row">
               <div
                 class="col-xl-6 col-lg-6 wow slideInLeft"
-                data-wow-duration="1500ms"
-                data-wow-delay="200ms"
-              >
+                data-wow-duration="1000ms"
+                [attr.data-wow-delay]="item.delay+'ms'"
+                >
                 <div class="tabs-content__inner-left">
                   <div class="tabs-content__inner-img">
                     <img [src]="item.image" alt="" />
@@ -826,8 +827,8 @@
     <ul class="list-unstyled gallery-one__list">
       <!--Gallery One Single Start-->
       <li
-        class="gallery-one__single wow fadeInUp"
-        data-wow-delay="100ms"
+        class="gallery-one__single wow fadeInLeft"
+        [attr.data-wow-delay]="item.delay+'ms'"
         *ngFor="let item of gallery"
       >
         <div class="gallery-one__img">
@@ -869,7 +870,9 @@
       <div class="col-xl-6">
         <div class="events-one__right">
           <ul class="list-unstyled events-one__list">
-            <li *ngFor="let item of posts">
+            <li *ngFor="let item of posts" class="wow fadeInRight"  
+                       [attr.data-wow-delay]="item.delay+'ms'"
+            >
               <div class="events-one__img">
                 <img [src]="item.image1" alt="" />
                 <div class="events-one__date">

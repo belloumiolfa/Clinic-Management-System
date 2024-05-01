@@ -1,6 +1,7 @@
 export const departments = [
   {
     id: "2",
+    delay:100,
     title: "Endodontie ",
     subtitle: "Traitement Endodontie",
     icon: "assets/images/icon/root-canal.png",
@@ -37,6 +38,7 @@ export const departments = [
   },
   {
     id: "4",
+    delay:200,
     title: " Buccale",
     subtitle: "Médecine buccale",
     icon: "assets/images/icon/dental-surgery.png",
@@ -75,6 +77,7 @@ export const departments = [
   },
   {
     id: "3",
+    delay:300,
     title: "Orthodontie",
     subtitle: "Traitement Orthodontie",
     icon: "assets/images/icon/braces.png",
@@ -112,6 +115,7 @@ export const departments = [
   },
   {
     id: "5",
+    delay:400,
     title: "Odontologie pédiatrique",
     subtitle: "Odontologie pédiatrique",
     icon: "assets/images/icon/happy-tooth.png",
@@ -150,6 +154,7 @@ export const departments = [
   },
   {
     id: "6",
+    delay:500,
     title: "Implantologie",
     subtitle: "Implantologie Permanente",
     icon: "assets/images/icon/implant.png",
@@ -187,6 +192,7 @@ export const departments = [
   },
   {
     id: "7",
+    delay:600,
     title: "urgence",
     subtitle: "Soins d'urgence",
     icon: "assets/images/icon/dentist.png",
@@ -225,6 +231,7 @@ export const departments = [
   },
   {
     id: "1",
+    delay:700,
     title: "Soins  ",
     subtitle: "Soins conservateurs",
     icon: "assets/images/icon/dental-care.png",

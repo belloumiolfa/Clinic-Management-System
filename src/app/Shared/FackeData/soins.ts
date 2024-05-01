@@ -1,6 +1,7 @@
 export const soins = [
   {
     id: "1",
+    delay:100,
     title: "Facettes",
     subtitle: "Facettes",
     description:
@@ -33,6 +34,7 @@ export const soins = [
   },
   {
     id: "2",
+    delay:200,
     title: "Couronnes",
     subtitle: "Couronnes",
     description:
@@ -66,6 +68,7 @@ export const soins = [
   },
   {
     id: "3",
+    delay:300,
     title: "Prothèse amovible",
     subtitle: "Prothèse amovible",
     description:
@@ -99,6 +102,7 @@ export const soins = [
   },
   {
     id: "4",
+    delay:400,
     title: "Appareillage orthodontique fixe et gouttières",
     subtitle: "Appareillage",
     description:
@@ -132,6 +136,7 @@ export const soins = [
   },
   {
     id: "5",
+    delay:500,
     title: "Dévitalisation",
     subtitle: "Dévitalisation",
     description:
@@ -164,6 +169,7 @@ export const soins = [
   },
   {
     id: "6",
+    delay:600,
     title: "Dentisterie esthétique",
     subtitle: "  Esthétique",
     description:

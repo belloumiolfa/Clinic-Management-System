@@ -1,6 +1,6 @@
 import { Component } from "@angular/core";
 import { RouterOutlet } from "@angular/router";
-import { NgwWowModule } from "ngx-wow";
+import { NgwWowModule, NgwWowService } from "ngx-wow";
 
 @Component({
   selector: "app-root",
@@ -11,4 +11,8 @@ import { NgwWowModule } from "ngx-wow";
 })
 export class AppComponent {
   title = "Adelclinic";
+  constructor(private wowService: NgwWowService) {
+    this.wowService.init();
+  }
+
 }

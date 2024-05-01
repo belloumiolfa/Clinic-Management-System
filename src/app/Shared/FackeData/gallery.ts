@@ -1,6 +1,7 @@
 export const gallery = [
   {
     id: "6",
+    delay:100,
     home: true,
     url: "assets/images/photo3.png",
     alt: "Soins dentaires",
@@ -10,6 +11,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:200,
     home: true,
     url: "assets/images/photo5.png",
     alt: "Soins dentaires",
@@ -19,6 +21,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:300,
     home: false,
     url: "assets/images/photo1.png",
     alt: "Soins dentaires",
@@ -28,6 +31,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:400,
     home: true,
     url: "assets/images/photo4.png",
     alt: "Soins dentaires",
@@ -37,6 +41,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:500,
     home: false,
     url: "assets/images/photo2.png",
     alt: "Soins dentaires",
@@ -46,6 +51,7 @@ export const gallery = [
   },
   {
     id: "2",
+    delay:600,
     home: true,
     url: "assets/images/soins/couronne.png",
     alt: "Couronne",
@@ -55,6 +61,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:700,
     home: true,
     url: "assets/images/soins/prothèse amovible.png",
     alt: "Prothèse Amovible",
@@ -65,6 +72,7 @@ export const gallery = [
 
   {
     id: "5",
+    delay:800,
     home: true,
     url: "assets/images/soins/facette.png",
     alt: "Facette",
@@ -75,6 +83,7 @@ export const gallery = [
 
   {
     id: "1",
+    delay:900,
     home: false,
     url: "assets/images/soins/appareillage.png",
     alt: "Appareillage",
@@ -85,6 +94,7 @@ export const gallery = [
 
   {
     id: "3",
+    delay:1000,
     home: false,
     url: "assets/images/soins/dentisterie esthétique.png",
     alt: "Dentisterie Esthétique",
@@ -94,6 +104,7 @@ export const gallery = [
   },
   {
     id: "4",
+    delay:1100,
     home: false,
     url: "assets/images/soins/dévitalisation.png",
     alt: "Dévitalisation",
@@ -105,6 +116,7 @@ export const gallery = [
   /*  
   {
     id: '6',
+    delay:1200,
     home: false,
     url: 'assets/images/800x600.png',
     alt: 'Soins dentaires',
@@ -114,6 +126,7 @@ export const gallery = [
   }, */
   {
     id: "6",
+    delay:1200,
     home: false,
     url: "assets/images/soins/gouttières.png",
     alt: "Gouttières",
@@ -126,6 +139,7 @@ export const gallery = [
    */
   {
     id: "6",
+    delay:1300,
     home: false,
     url: "assets/images/choose-us.png",
     alt: "Pour quoi nous !",
@@ -135,6 +149,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:1400,
     home: false,
     url: "assets/images/clinic.png",
     alt: "Clinique",
@@ -144,6 +159,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:1500,
     home: false,
     url: "assets/images/banner1.png",
     alt: "AdelDental",
@@ -153,6 +169,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:1600,
     home: false,
     url: "assets/images/tips/tips1.png",
     alt: "Conseil 1",
@@ -162,6 +179,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:1700,
     home: false,
     url: "assets/images/tips/tips2.png",
     alt: "Conseil 2",
@@ -171,6 +189,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:1800,
     home: false,
     url: "assets/images/tips/tips3.png",
     alt: "Conseil 3",
@@ -180,6 +199,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:1900,
     home: false,
     url: "assets/images/tips/tips4.png",
     alt: "Conseil 4",
@@ -189,6 +209,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2000,
     home: false,
     url: "assets/images/tips/tips5.png",
     alt: "Conseil 5",
@@ -203,6 +224,7 @@ export const gallery = [
 
   {
     id: "6",
+    delay:2100,
     home: false,
     url: "assets/images/team/Monica_CACAU.jpg",
     alt: "Assistante Dentaire",
@@ -212,6 +234,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2200,
     home: false,
     url: "assets/images/team/Mihaela_ACINTE.jpg",
     alt: "Assistante Dentaire",
@@ -221,6 +244,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2300,
     home: false,
     url: "assets/images/team/Raluca.jpg",
     alt: "Assistante Dentaire",
@@ -230,6 +254,7 @@ export const gallery = [
   },
   /* {
     id: "6",
+    delay:00,
     home: false,
     url: "assets/images/team/Ikrame ZIANI.jpg",
     alt: "Assistante Stagiaire",
@@ -239,6 +264,7 @@ export const gallery = [
   }, */
   {
     id: "6",
+    delay:2400,
     home: false,
     url: "assets/images/team/Ana Simona CALIMAN.jpg",
     alt: "Assistante Dentaire",
@@ -248,6 +274,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2500,
     home: false,
     url: "assets/images/team/Malek_CHENITI.jpg",
     alt: "Dentiste généraliste",
@@ -257,6 +284,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2600,
     home: false,
     url: "assets/images/team/Amine_jmour.jpg",
     alt: "Dentiste généraliste",
@@ -266,6 +294,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2700,
     home: false,
     url: "assets/images/team/Christina.jpg",
     alt: "Dentiste généraliste",
@@ -275,6 +304,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2800,
     home: false,
     url: "assets/images/team/Farid_khettab.jpg",
     alt: "Dentiste généraliste",
@@ -284,6 +314,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:2900,
     home: false,
     url: "assets/images/team/Slim_benhassouna.jpg",
     alt: "Dentiste généraliste",
@@ -293,6 +324,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3000,
     home: false,
     url: "assets/images/team/Ahmed khayati.jpg",
     alt: "Dentiste généraliste",
@@ -302,6 +334,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3100,
     home: false,
     url: "assets/images/team/Wael_hsini.jpg",
     alt: "Dentiste généraliste",
@@ -311,6 +344,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3200,
     home: false,
     url: "assets/images/team/karim_bensalem.jpg",
     alt: "Dentiste généraliste",
@@ -320,6 +354,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3300,
     home: false,
     url: "assets/images/team/Lamia_el-abassi.jpg",
     alt: "Dentiste généraliste",
@@ -329,6 +364,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3400,
     home: false,
     url: "assets/images/team/Seif_mouelhi.jpg",
     alt: "Spécialiste ODF",
@@ -338,6 +374,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3500,
     home: false,
     url: "assets/images/team/Andrei BOURSCHEIT.jpg",
     alt: "Implantologue",
@@ -347,6 +384,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3600,
     home: false,
     url: "assets/images/team/Ourdia.jpg",
     alt: "Assistante Dentaire",
@@ -359,6 +397,7 @@ export const gallery = [
    */
   {
     id: "6",
+    delay:3700,
     home: false,
     url: "assets/images/Materiels/systèmes de séparateur amalgame (2).png",
     alt: "Systèmes de séparateur d'amalgame",
@@ -368,6 +407,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3800,
     home: false,
     url: "assets/images/Materiels/systèmes de séparateur amalgame.png",
     alt: "Systèmes de séparateur d'amalgame",
@@ -377,6 +417,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:3900,
     home: false,
     url: "assets/images/Materiels/systèmes de séparateur amalgame (1).png",
     alt: "Systèmes de séparateur d'amalgame",
@@ -386,6 +427,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:4000,
     home: false,
     url: "assets/images/Materiels/unité dentaire stern weber (2013).png",
     alt: "Unité dentaire stern weber (2013)",
@@ -395,6 +437,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:4100,
     home: false,
     url: "assets/images/Materiels/Unités de soins dentaires T5 Master (2017).png",
     alt: "Unités de soins dentaires T5 Master (2017)",
@@ -405,6 +448,7 @@ export const gallery = [
 
   {
     id: "6",
+    delay:4200,
     home: false,
     url: "assets/images/Materiels/systèmes de séparateur amalgame (3).png",
     alt: "Systèmes de séparateur d'amalgame",
@@ -415,6 +459,7 @@ export const gallery = [
 
   {
     id: "6",
+    delay:4300,
     home: false,
     url: "assets/images/Materiels/unité dentaire Vitali SD6 (2014).png",
     alt: "Unité dentaire Vitali SD6 (2014)",
@@ -424,6 +469,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:4400,
     home: false,
     url: "assets/images/Materiels/Microscope.png",
     alt: "Microscope",
@@ -437,6 +483,7 @@ export const gallery = [
    */
   {
     id: "6",
+    delay:4500,
     home: false,
     url: "assets/images/departments/soins-conservateurs.png",
     alt: "Soins conservateurs",
@@ -446,6 +493,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:4600,
     home: false,
     url: "assets/images/departments/pédiatrique.png",
     alt: "Odontologie pédiatrique",
@@ -456,6 +504,7 @@ export const gallery = [
 
   {
     id: "6",
+    delay:4700,
     home: false,
     url: "assets/images/departments/médecine et chirurgie buccale.png",
     alt: "Médecine et chirurgie buccale",
@@ -466,6 +515,7 @@ export const gallery = [
 
   {
     id: "6",
+    delay:4800,
     home: false,
     url: "assets/images/departments/endodontie.png",
     alt: "Endodontie",
@@ -476,6 +526,7 @@ export const gallery = [
 
   {
     id: "6",
+    delay:4900,
     home: false,
     url: "assets/images/departments/implantologie.png",
     alt: "Implantologie",
@@ -485,6 +536,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:5000,
     home: false,
     url: "assets/images/departments/orthodontie.png",
     alt: "Orthodontie",
@@ -494,6 +546,7 @@ export const gallery = [
   },
   {
     id: "6",
+    delay:5100,
     home: false,
     url: "assets/images/departments/urgence.png",
     alt: "Soins d'urgence",

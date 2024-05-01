@@ -4,7 +4,9 @@
     <div class="container">
         <div class="row">
             <div class="col-xl-4 col-lg-4 col-md-6 wow fadeInUp"  
-            *ngFor="let item of team" data-wow-delay="100ms">
+            *ngFor="let item of team"             
+            [attr.data-wow-delay]="item.delay+'ms'"
+            >
                 <!--Team One Single Start-->
                 <div class="team-one__single">
                     <div class="team-one__img">
