@@ -84,7 +84,7 @@
                 <a [routerLink]="item.dropdown ? '' : item.url">{{
                   item.label
                 }}</a>
-                <ul class="shadow-box" *ngIf="item.dropdown">
+                <!-- <ul class="shadow-box" *ngIf="!!item.dropdown">
                   <li
                     [class]="subItem.dropdown ? 'dropdown' : ''"
                     *ngFor="let subItem of item.subLinks"
@@ -92,13 +92,13 @@
                     <a [routerLink]="subItem.dropdown ? '' : subItem.url">{{
                       subItem.label
                     }}</a>
-                    <ul class="shadow-box" *ngIf="subItem.dropdown">
+                    <ul class="shadow-box" *ngIf="!!subItem.dropdown">
                       <li>
                         <a [routerLink]="subItem.url">{{ subItem.label }}</a>
                       </li>
                     </ul>
                   </li>
-                </ul>
+                </ul> -->
               </li>
             </ul>
           </div>

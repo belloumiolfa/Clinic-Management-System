@@ -2,6 +2,7 @@ export const postes = [
   {
     id: "1",
     image1: "assets/images/blog/blog1.png",
+    imageDetail:'assets/images/blog/blog1-detail.png',
     date: "Nov 11 2023",
     title: "Les Meilleures Suggestions pour une Bonne Santé Dentaire ",
     subTitle: "Un Sourire Radieux à Portée de Brosse    ",
@@ -61,6 +62,7 @@ export const postes = [
   {
     id: "2",
     image1: "assets/images/blog/blog2.png",
+    imageDetail:'assets/images/blog/blog2-detail.png',
     date: "Nov 11 2023",
     title: "Le Sourire à Chaque Étape: Soins Dentaires Pour les Enfants",
     subTitle: "",
@@ -103,6 +105,7 @@ export const postes = [
   {
     id: "3",
     image1: "assets/images/blog/blog3.png",
+    imageDetail:'assets/images/blog/blog3-detail.png',
     date: "Nov 11 2023",
     title: "L'Impact du Stress sur Votre Sourire et Comment y Remédier",
     subTitle: "",

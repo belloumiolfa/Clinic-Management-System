@@ -68,7 +68,7 @@ export class HomeComponent {
   testimonialsOptions: OwlOptions = {
     loop: true,
     autoplay: true,
-    autoplayTimeout: 3000, // Adjust the timeout according to your needs (in milliseconds)
+    autoplayTimeout: 3000, 
     mouseDrag: true,
     touchDrag: true,
     pullDrag: false,

@@ -8,6 +8,8 @@ import { SpecialitiesComponent } from "./Pages/specialities/specialities.compone
 import { TeamComponent } from "./Pages/team/team.component";
 import { BlogComponent } from "./Pages/blog/blog.component";
 import { ContactComponent } from "./Pages/contact/contact.component";
+import { BlogContentComponent } from "./Components/blog-content/blog-content.component";
+import { PostDetailComponent } from "./Components/post-detail/post-detail.component";
 
 export const routes: Routes = [
   {
@@ -27,8 +29,8 @@ export const routes: Routes = [
         path: "blog",
         component: BlogComponent,
         children: [
-          { path: "", component: BlogComponent },
-          { path: ":id", component: BlogComponent },
+          { path: "", component: BlogContentComponent },
+          { path: ":id", component: PostDetailComponent },
         ],
       },
       { path: "contact", component: ContactComponent },

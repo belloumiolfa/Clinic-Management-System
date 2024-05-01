@@ -316,10 +316,10 @@
           data-wow-duration="2500ms"
         >
           <div class="welcome-one__img-one">
-            <img src="assets/images/resources/welcome-1-1.jpg" alt="" />
+            <img src="assets/images/resources/welcome-1-2.png" alt="" />
           </div>
           <div class="welcome-one__img-two">
-            <img src="assets/images/resources/welcome-1-2.jpg" alt="" />
+            <img src="assets/images/resources/welcome-1-1.png" alt="" />
           </div>
         </div>
       </div>
@@ -350,7 +350,7 @@
                 </p>
               </div>
             </li>
-            <li class="col-md-6 col-xl-12">
+           <!--  <li class="col-md-6 col-xl-12">
               <div class="icon">
                 <span class="icon-success"></span>
               </div>
@@ -361,8 +361,8 @@
                   compassionnels.
                 </p>
               </div>
-            </li>
-            <li class="col-md-6 col-xl-12">
+            </li> -->
+          <!--   <li class="col-md-6 col-xl-12">
               <div class="icon">
                 <span class="icon-success"></span>
               </div>
@@ -373,7 +373,7 @@
                   vous pouvez faire confiance.
                 </p>
               </div>
-            </li>
+            </li> -->
             <li class="col-md-6 col-xl-12">
               <div class="icon">
                 <span class="icon-money-bag"></span>
@@ -388,9 +388,9 @@
             </li>
           </ul>
           <div class="welcomw-one__bottom">
-            <a [routerLink]="" class="thm-btn">Discover More</a>
-            <a href="team.html" class="welcome-one__expert"
-              >Speak with Expert</a
+            <a [routerLink]="'about'" class="thm-btn">A propos de nous </a>
+            <a [routerLink]="'contact'" class="welcome-one__expert"
+              >Contacter un Expert</a
             >
           </div>
         </div>
@@ -710,7 +710,7 @@
         <div class="testimonial-two__right">
           <owl-carousel-o
             [options]="testimonialsOptions"
-            class="testimonial-two__carousel owl-carousel owl-theme thm-owl__carousel"
+            class="testimonial-two__carousel   owl-theme thm-owl__carousel"
           >
             <ng-template carouselSlide *ngFor="let item of testimonials">
               <!--Testimonial Two Single Start-->
