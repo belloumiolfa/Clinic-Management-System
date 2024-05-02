@@ -1,0 +1,144 @@
+<!--Site Footer Start-->
+<footer class="site-footer">
+  <div class="site-footer__top">
+    <div class="site-footer__shape-1 float-bob-x">
+      <img src="assets/images/shapes/site-footer-shape-1.png" alt="" />
+    </div>
+    <div class="container">
+      <div class="row">
+        <div
+          class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp"
+          data-wow-delay="100ms"
+        >
+          <div class="footer-widget__column footer-widget__about">
+            <div class="footer-widget__logo">
+              <a [routerLink]=""
+                ><img src="assets/images/resources/logo-2.png" alt=""
+              /></a>
+            </div>
+            <div class="footer-widget__about-text-box">
+              <p class="footer-widget__about-text">
+                Cette clinique de renom se démarque en réunissant, dans un même
+                écrin, toutes les spécialités de la médecine dentaire.
+              </p>
+            </div>
+            <form class="footer-widget__subscribe-box">
+              <div class="footer-widget__subscribe-input-box">
+                <input type="email" placeholder=" Adresse Email" name="email" />
+                <button type="submit" class="footer-widget__subscribe-btn">
+                  <img src="assets/images/icon/paper-plan.png" alt="" />
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div
+          class="col-xl-2 col-lg-6 col-md-6 wow fadeInUp"
+          data-wow-delay="200ms"
+        >
+          <div class="footer-widget__column footer-widget__Explore">
+            <div class="footer-widget__title-box">
+              <h3 class="footer-widget__title">Explorer</h3>
+            </div>
+            <ul class="footer-widget__Explore-list list-unstyled">
+              <li *ngFor="let item of links">
+                <a [routerLink]="item.url">{{ item.label }}</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="col-xl-2 col-lg-6 col-md-6 wow fadeInUp"
+          data-wow-delay="300ms"
+        >
+          <div class="footer-widget__column footer-widget__Fundraising">
+            <div class="footer-widget__title-box">
+              <h3 class="footer-widget__title">Lien utiles</h3>
+            </div>
+            <ul class="footer-widget__Explore-list list-unstyled">
+              <li><a [routerLink]=""> </a></li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp"
+          data-wow-delay="400ms"
+        >
+          <div class="footer-widget__column footer-widget__Contact">
+            <div class="footer-widget__title-box">
+              <h3 class="footer-widget__title">Contact</h3>
+            </div>
+            <ul class="footer-widget__Contact-list list-unstyled">
+              <li>
+                <div class="icon">
+                  <span class="icon-telephone"></span>
+                </div>
+                <div class="text">
+                  <p>
+                    <a [href]="'tel:+' + contact.phone1">{{
+                      contact.phone1
+                    }}</a>
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="icon">
+                  <span class="icon-email"></span>
+                </div>
+
+                <div class="text">
+                  <p>
+                    <a [href]="'mailto:' + contact.email2">{{
+                      contact.email2
+                    }}</a>
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="icon">
+                  <span class="icon-email"></span>
+                </div>
+                <div class="text">
+                  <p>
+                    <a [href]="'mailto:' + contact.email1">{{
+                      contact.email1
+                    }}</a>
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div class="icon">
+                  <span class="icon-pin"></span>
+                </div>
+                <div class="text">
+                  <p>{{ contact.location }}</p>
+                </div>
+              </li>
+            </ul>
+            <div class="site-footer__social">
+              <div *ngFor="let item of contact.socialMedia">
+                <a [routerLink]="item.link" *ngIf="item.available"
+                  ><i [class]="item.icon"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="site-footer__bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-xl-12">
+          <div class="site-footer__bottom-inner">
+            <p class="site-footer__bottom-text">
+              © Copyright 2024 by <a [routerLink]="">Artemico.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+<!--Site Footer End-->

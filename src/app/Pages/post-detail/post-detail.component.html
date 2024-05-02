@@ -1,0 +1,57 @@
+<div class="news-details__left">
+  <div class="news-details__img">
+    <img [src]="post?.imageDetail" alt="" />
+    <div class="news-details__date">
+      <span>{{ post?.date }}</span>
+    </div>
+  </div>
+  <div class="news-details__content">
+    <ul class="list-unstyled news-details__meta">
+      <li>
+        <a href="news-details.html"
+          ><i class="fas fa-user-circle"></i>
+
+          {{ post?.author?.name }}</a
+        >
+      </li>
+      <!-- <li><a href="news-details.html"><i class="fas fa-comments"></i> 02
+                    Comments</a>
+            </li> -->
+    </ul>
+    <h3 class="news-details__title">
+      {{ post?.title }}
+    </h3>
+    <p class="news-details__text-1">{{ post?.introduction }}</p>
+    <div *ngFor="let item of post?.section">
+      <h5>{{ item.title }}</h5>
+      <p>
+        {{ item.text }}
+      </p>
+      <div class="news-details__img">
+        <img [src]="item.image" alt="" *ngIf="item.image !== ''" />
+      </div>
+    </div>
+    <p class="news-details__text-2">{{ post?.conclusion }}</p>
+  </div>
+  <div class="news-details__bottom">
+    <p class="news-details__tags">
+      <span>Tags</span>
+      <a *ngFor="let item of post?.tags">{{ item }}</a>
+    </p>
+    <div class="news-details__social-list">
+      <div *ngFor="let item of contact.socialMedia">
+        <a [routerLink]="item.link" *ngIf="item.available"
+          ><i [class]="item.icon"></i
+        ></a>
+      </div>
+    </div>
+  </div>
+  <div class="news-details__pagenation-box">
+    <ul class="list-unstyled news-details__pagenation">
+      <li *ngFor="let item of post?.blocs">
+        {{ item }}
+      </li>
+    </ul>
+  </div>
+ 
+</div>

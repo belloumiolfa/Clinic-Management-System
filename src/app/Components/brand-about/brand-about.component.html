@@ -1,0 +1,26 @@
+><!--Brand One Start-->
+<section class="brand-one">
+  <div class="container">
+    <!--     <div class="brand-one__title"></div>
+ -->
+    <div class="thm-swiper__slider swiper-container">
+      <owl-carousel-o [options]="brandOptions" class="swiper-wrapper">
+        <ng-template carouselSlide *ngFor="let item of soins">
+          <div class="swiper-slide">
+            <img [src]="item.icon" alt="" style="width: 100px; height: 100px" />
+          </div>
+        </ng-template>
+      </owl-carousel-o>
+    </div>
+    <!-- If we need navigation buttons -->
+    <!--  <div class="brand-one__nav">
+      <div class="swiper-button-prev" id="brand-one__swiper-button-next">
+        <i class="fas fa-angle-left"></i>
+      </div>
+      <div class="swiper-button-next" id="brand-one__swiper-button-prev">
+        <i class="fas fa-angle-right"></i>
+      </div>
+    </div> -->
+  </div>
+</section>
+<!--Brand One End-->

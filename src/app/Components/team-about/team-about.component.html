@@ -1,0 +1,42 @@
+<!--Team One Start-->
+<section class="team-one">
+  <div class="container">
+    <div class="section-title text-center">
+      <span class="section-title__tagline">Rencontrez nos experts </span>
+      <h2 class="section-title__title">
+        Nous pouvons vous conseiller <br />et vous aider
+      </h2>
+    </div>
+    <div>
+      <owl-carousel-o [options]="teamOptions">
+        <ng-template carouselSlide *ngFor="let item of team">
+          <div
+            class="wow fadeInUp"
+            [attr.data-wow-delay]="item.delay + 'ms'"
+            style="margin: 5px"
+          >
+            <!--Team One Single Start-->
+            <div class="team-one__single">
+              <div class="team-one__img">
+                <img [src]="item.image" alt="" />
+              </div>
+              <div class="team-one__content">
+                <h3 class="team-one__name">
+                  <a href="team.html">{{ item.fullName }}</a>
+                </h3>
+                <p class="team-one__sub-title">{{ item.speciality }}</p>
+                <div class="team-one__social">
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-facebook"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+              </div>
+            </div>
+            <!--Team One Single End-->
+          </div>
+        </ng-template>
+      </owl-carousel-o>
+    </div>
+  </div>
+</section>
+<!--Team One End-->

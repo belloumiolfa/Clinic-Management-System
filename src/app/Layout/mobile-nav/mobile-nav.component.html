@@ -1,0 +1,58 @@
+<div [class]="open ? 'mobile-nav__wrapper expanded' : 'mobile-nav__wrapper '">
+  <div
+    [class]="'mobile-nav__overlay mobile-nav__toggler  '"
+    id="mobile-nav__overlay"
+    (click)="openHeader(open)"
+  ></div>
+  <!-- /.mobile-nav__overlay -->
+  <div [class]="' mobile-nav__content  '" data-wow-delay="500ms">
+    <span
+      class="mobile-nav__close mobile-nav__toggler"
+      (click)="openHeader(open)"
+      ><i class="fa fa-times"></i
+    ></span>
+
+    <div class="logo-box">
+      <a href="index.html" aria-label="logo image"
+        ><img src="assets/images/resources/logo-2.png" width="143" alt=""
+      /></a>
+    </div>
+    <!-- /.logo-box -->
+    <div class="mobile-nav__container">
+      <app-menu (open)="openHeader($event)" [mobile]="true"></app-menu>
+    </div>
+    <!-- /.mobile-nav__container -->
+
+    <ul class="mobile-nav__contact list-unstyled">
+      <li>
+        <i class="fa fa-envelope"></i>
+        <a [href]="'mailto:' + contact.email1">{{ contact.email1 }}</a>
+      </li>
+      <li>
+        <i class="fa fa-envelope"></i>
+        <a [href]="'mailto:' + contact.email2">{{ contact.email2 }}</a>
+      </li>
+      <li>
+        <i class="fa fa-phone-alt"></i>
+        <a [href]="'tel:' + contact.phone1">{{ contact.phone1 }}</a>
+      </li>
+      <li *ngIf="contact.phone2 !== ''">
+        <i class="fa fa-phone-alt"></i>
+        <a [href]="'tel:' + contact.phone2">{{ contact.phone2 }}</a>
+      </li>
+    </ul>
+    <!-- /.mobile-nav__contact -->
+    <div class="mobile-nav__top">
+      <div class="mobile-nav__social">
+        <div *ngFor="let item of contact.socialMedia">
+          <a [routerLink]="item.link" *ngIf="item.available"
+            ><i [class]="item.icon"></i
+          ></a>
+        </div>
+      </div>
+      <!-- /.mobile-nav__social -->
+    </div>
+    <!-- /.mobile-nav__top -->
+  </div>
+  <!-- /.mobile-nav__content -->
+</div>

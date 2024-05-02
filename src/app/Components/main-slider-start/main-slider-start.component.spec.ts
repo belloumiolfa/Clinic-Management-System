@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { ClinicComponent } from './clinic.component';
+import { MainSliderStartComponent } from './main-slider-start.component';
 
-describe('ClinicComponent', () => {
-  let component: ClinicComponent;
-  let fixture: ComponentFixture<ClinicComponent>;
+describe('MainSliderStartComponent', () => {
+  let component: MainSliderStartComponent;
+  let fixture: ComponentFixture<MainSliderStartComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ClinicComponent]
+      imports: [MainSliderStartComponent]
     })
     .compileComponents();
     
-    fixture = TestBed.createComponent(ClinicComponent);
+    fixture = TestBed.createComponent(MainSliderStartComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

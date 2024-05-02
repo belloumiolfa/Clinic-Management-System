@@ -11,10 +11,10 @@ export const links = [
     id: 1,
     label: "Notre Clinique",
     url: "about",
-    dropdown: false,
+    dropdown: true,
     home: true,
     subLinks: [
-      /* {
+       {
         id: 0,
         label: "A PROPOS",
         url: "about",
@@ -27,7 +27,7 @@ export const links = [
         url: "appointment",
         dropdown: false,
         subLinks: [],
-      }, */
+      }, 
     ],
   },
   {

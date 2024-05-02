@@ -1,0 +1,50 @@
+<div class="main-header-two__top">
+  <div class="main-header-two__top-inner">
+    <div class="main-header-two__top-left">
+      <ul class="list-unstyled main-header-two__contact-list">
+        <li>
+          <div class="icon">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="text">
+            <p>{{ contact.location }}</p>
+          </div>
+        </li>
+        <li>
+          <div class="icon">
+            <i class="fas fa-envelope"></i>
+          </div>
+          <div class="text">
+            <p>
+              <a [href]="'mailto:' + contact.email1">{{ contact.email1 }}</a>
+            </p>
+          </div>
+          <div class="text">
+            <p>
+              <a [href]="'mailto:' + contact.email2">{{ contact.email2 }}</a>
+            </p>
+          </div>
+        </li>
+      </ul>
+    </div>
+    <div class="main-header-two__top-right">
+      <!-- <div class="main-header-two__login">
+          <ul class="list-unstyled main-header-two__login-list">
+            <li>
+              <a href="login-register.html">
+                <i class="icon-account"></i> Login</a
+              >
+            </li>
+            <li><a href="login-register.html">Register</a></li>
+          </ul>
+        </div> -->
+      <div class="main-header-two__social">
+        <div *ngFor="let item of contact.socialMedia">
+          <a [href]="item.link" *ngIf="item.available === true"
+            ><i [class]="item.icon"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

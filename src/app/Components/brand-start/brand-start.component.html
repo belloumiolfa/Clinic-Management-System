@@ -1,0 +1,18 @@
+<!--Brand One Start-->
+<section class="brand-two">
+    <div class="container">
+      <div class="thm-swiper__slider swiper-container">
+        <div>
+          <owl-carousel-o [options]="brandOptions" class="swiper-wrapper">
+            <ng-template carouselSlide *ngFor="let item of soins">
+              <div class="swiper-slide">
+                <img [src]="item.icon" alt="" style="width: 70px; height: 70px" />
+              </div>
+            </ng-template>
+          </owl-carousel-o>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--Brand One End-->
+  

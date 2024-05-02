@@ -1,0 +1,19 @@
+<div [class]="search ? 'search-popup active' : 'search-popup'">
+  <div
+    class="search-popup__overlay search-toggler"
+    (click)="closeSearch()"
+  ></div>
+  <!-- /.search-popup__overlay -->
+  <div class="search-popup__content">
+    <form action="#">
+      <label for="search" class="sr-only">Recherche</label
+      ><!-- /.sr-only -->
+      <input type="text" id="search" placeholder="Recherchez ici..." />
+      <button type="submit" aria-label="search submit" class="thm-btn">
+        <i class="icon-magnifying-glass"></i>
+      </button>
+    </form>
+  </div>
+  <!-- /.search-popup__content -->
+</div>
+<!-- /.search-popup -->

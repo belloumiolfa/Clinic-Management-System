@@ -1,0 +1,56 @@
+<!--blog One Start-->
+<section class="events-one">
+  <div class="container">
+    <div class="row">
+      <div class="col-xl-6">
+        <div class="events-one__left">
+          <div class="section-title text-left">
+            <span class="section-title__tagline">Actualités</span>
+            <h2 class="section-title__title">Postes les plus récents</h2>
+          </div>
+          <p class="events-one__text">
+            Attendez-vous à trouver des articles intéressants et informatifs qui
+            traitent des préoccupations dentaires courantes.
+          </p>
+          <a href="events.html" class="thm-btn events-one__btn"
+            >Voir tous les postes</a
+          >
+        </div>
+      </div>
+      <div class="col-xl-6">
+        <div class="events-one__right">
+          <ul class="list-unstyled events-one__list">
+            <li
+              *ngFor="let item of posts"
+              class="wow fadeInRight"
+              [attr.data-wow-delay]="item.delay + 'ms'"
+            >
+              <div class="events-one__img">
+                <img [src]="item.image1" alt="" />
+                <div class="events-one__date">
+                  <p>{{ item.date }}</p>
+                </div>
+              </div>
+              <div class="events-one__content">
+                <ul class="list-unstyled events-one__meta">
+                  <li><i class="fas fa-user"></i>{{ item.author.name }}</li>
+                  <!--                   <li><i class="fas fa-map-marker-alt"></i>New York</li>
+   -->
+                </ul>
+                <h3 class="events-one__title">
+                  <a [routerLink]="'/blog/' + item.id">{{ item.title }}</a>
+                </h3>
+                <div class="events-one__read-more">
+                  <a [routerLink]="'/blog/' + item.id">
+                    <span class="icon-right-arrow"></span> En savoir plus
+                  </a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--blog One End-->

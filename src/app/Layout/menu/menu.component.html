@@ -1,0 +1,40 @@
+<ul class="main-menu__list">
+  <li [class]="item.dropdown ? 'dropdown' : ''" *ngFor="let item of links">
+    <a
+      [class]="expand ? 'expanded' : ''"
+      [routerLink]="item.dropdown ? '' : item.url"
+      (click)="expandSubLinks(expand)"
+      >{{ item.label }}
+      <button
+        aria-label="dropdown toggler"
+        [class]="expand ? 'expanded' : ''"
+        *ngIf="item.dropdown && mobile"
+      >
+        <i class="fa fa-angle-down"></i></button
+    ></a>
+
+    <ul
+      [style]="expand ? 'display: block' : 'dsiplay:none'"
+      class="shadow-box"
+      *ngIf="item.dropdown"
+    >
+      <li
+        *ngFor="let subItem of item.subLinks"
+        [class]="subItem.dropdown ? 'dropdown' : ''"
+      >
+        <a
+          [class]="expand ? 'expanded' : ''"
+          [routerLink]="subItem.dropdown ? '' : subItem.url"
+          (click)="expandSubLinks(expand)"
+          >{{ subItem.label }}
+          <button
+            [class]="expand ? 'expanded' : ''"
+            aria-label="dropdown toggler"
+            *ngIf="subItem.dropdown"
+          >
+            <i class="fa fa-angle-down"></i></button
+        ></a>
+      </li>
+    </ul>
+  </li>
+</ul>

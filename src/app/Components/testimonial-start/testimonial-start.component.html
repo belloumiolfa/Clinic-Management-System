@@ -1,0 +1,71 @@
+<!--Testimonial Two Start-->
+<section class="testimonial-two">
+  <div
+    class="testimonial-two-bg"
+    style="
+      background-image: url(assets/images/backgrounds/testimonial-two-bg.png);
+    "
+  ></div>
+  <div class="container">
+    <div class="row">
+      <div class="col-xl-4">
+        <div class="testimonial-two__left">
+          <div class="section-title text-left">
+            <span class="section-title__tagline">Nos Témoignages</span>
+            <h2 class="section-title__title">
+              Ce Que Les Gens Disent De Nos Services
+            </h2>
+          </div>
+          <p class="testimonial-two__text"></p>
+        </div>
+      </div>
+      <div class="col-xl-8">
+        <div class="testimonial-two__right">
+          <owl-carousel-o
+            [options]="testimonialsOptions"
+            class="testimonial-two__carousel owl-theme thm-owl__carousel"
+          >
+            <ng-template carouselSlide *ngFor="let item of testimonials">
+              <!--Testimonial Two Single Start-->
+              <div class="item" style="margin: 12px">
+                <div class="testimonial-two__single">
+                  <div class="testimonial-two__client-info">
+                    <div class="testimonial-two__client-img">
+                      <img [src]="item.img" alt="" />
+                    </div>
+                    <div class="testimonial-two__client-content">
+                      <h4 class="testimonial-two__client-name">
+                        {{ item.fullName }}
+                      </h4>
+                      <p class="testimonial-two__client-sub-title">
+                        {{ item.service }}
+                      </p>
+                    </div>
+                  </div>
+                  <p
+                    class="testimonial-two__text-2"
+                    style="height: 200px; overflow: auto"
+                  >
+                    {{ item.message }}
+                  </p>
+                  <div class="testimonial-two__quote">
+                    <span class="icon-quotes"></span>
+                  </div>
+                  <div class="testimonial-two__rating">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                  </div>
+                </div>
+              </div>
+              <!--Testimonial Two Single End--></ng-template
+            >
+          </owl-carousel-o>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--Testimonial Two End-->

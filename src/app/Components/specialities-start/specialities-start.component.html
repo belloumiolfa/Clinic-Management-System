@@ -1,0 +1,114 @@
+<!--department Start-->
+<section class="project-three">
+  <div class="container">
+    <div class="project-three__top">
+      <div class="row">
+        <div class="col-xl-9 col-lg-9">
+          <div class="project-three__top-left">
+            <div class="section-title text-left">
+              <span class="section-title__tagline"
+                >Que vous pouvez revenir
+              </span>
+              <h2 class="section-title__title">
+                Explorer les meilleurs spécialités présentés
+              </h2>
+            </div>
+          </div>
+        </div>
+        <!--   <div class="col-xl-5 col-lg-5">
+            <div class="project-three__top-right">
+              <ul
+                class="project-three__filter style1 post-filter list-unstyled clearfix"
+              >
+                <li data-filter=".filter-item" class="active">
+                  <span class="filter-text">Technology</span>
+                </li>
+                <li data-filter=".design">
+                  <span class="filter-text">Design</span>
+                </li>
+                <li data-filter=".edu">
+                  <span class="filter-text">Education</span>
+                </li>
+                <li data-filter=".video">
+                  <span class="filter-text">Videos</span>
+                </li>
+                <li data-filter=".game">
+                  <span class="filter-text">Gaming</span>
+                </li>
+              </ul>
+            </div>
+          </div> -->
+      </div>
+    </div>
+    <div class="project-three__bottom">
+      <div class="row filter-layout masonary-layout">
+        <!--Project One Single Start-->
+        <div
+          class="col-xl-4 col-lg-6 col-md-6 filter-item design video"
+          *ngFor="let item of departments"
+        >
+          <div
+            class="project-one__single wow fadeInUp"
+            [attr.data-wow-delay]="item.delay + 'ms'"
+          >
+            <div class="project-one__img-box">
+              <div class="project-one__img">
+                <img [src]="item.image" alt="" />
+              </div>
+              <div class="project-one__icon">
+                <i class="far fa-heart"></i>
+              </div>
+            </div>
+            <div class="project-one__content">
+              <div class="project-one__tag">
+                <p>{{ item.title }}</p>
+              </div>
+              <h3 class="project-one__title">
+                <a [routerLink]="'speciality/' + item.id">{{
+                  item.subtitle
+                }}</a>
+              </h3>
+              <div class="project-one__remaing">
+                <div class="icon">
+                  <i class="fa fa-user"></i>
+                </div>
+                <div class="text">
+                  <p>{{ item.experts[0].name }}</p>
+                </div>
+              </div>
+              <!--  <div class="progress-levels">
+                   <div class="progress-box">
+                    <div class="inner count-box">
+                      <div class="text">Raised</div>
+                      <div class="bar">
+                        <div class="bar-innner">
+                          <div class="skill-percent">
+                            <span
+                              class="count-text"
+                              data-speed="3000"
+                              data-stop="70"
+                              >0</span
+                            >
+                            <span class="percent">%</span>
+                          </div>
+                          <div class="bar-fill" data-percent="70"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-one__goals">
+                  <p class="project-one__goals-one">
+                    Achieved:<span>$3,9000</span>
+                  </p>
+                  <p class="project-one__goals-one">Goal:<span>$3,5000</span></p>
+                </div> -->
+            </div>
+          </div>
+        </div>
+        <!--Project One Single End-->
+      </div>
+    </div>
+  </div>
+</section>
+<!--department Three End-->

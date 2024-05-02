@@ -1,0 +1,38 @@
+<!--Categories Two Start-->
+<section class="categories-two">
+  <div class="container">
+    <div class="section-title text-center">
+      <span class="section-title__tagline">Explorer les soins </span>
+      <h2 class="section-title__title">
+        Vérifiez quelle soins <br />
+        Vous Inter
+      </h2>
+    </div>
+    <div class="categories-two__bottom">
+      <div class="categories-two__bottom-inner">
+        <div class="row">
+          <div
+            *ngFor="let item of soins"
+            class="col-xl-2 col-lg-4 col-md-6 wow fadeInLeft"
+            [attr.data-wow-delay]="item.delay + 'ms'"
+          >
+            <div class="categories-two__single">
+              <div class="categories-two__icon">
+                <span class=" ">
+                  <img [src]="item.icon" alt="" />
+                </span>
+              </div>
+              <h4 class="categories-two__title">{{ item.subtitle }}</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="categories-two__bottom-text">
+        Découvrez des soins pour vous et obtenez de bonnes recommandations
+        lorsque vous
+        <span>sélectionnez vos intéréts.</span>
+      </p>
+    </div>
+  </div>
+</section>
+<!--Categories Two End-->

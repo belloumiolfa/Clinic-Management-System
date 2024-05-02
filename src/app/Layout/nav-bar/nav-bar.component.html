@@ -1,0 +1,44 @@
+<nav
+  [class]="
+    scrolled
+      ? 'main-menu main-menu-two stricky-header stricked-menu stricky-fixed'
+      : 'main-menu main-menu-two '
+  "
+>
+  <div class="main-menu-two__wrapper">
+    <div class="main-menu-two__wrapper-inner">
+      <div class="main-menu-two__left">
+        <div class="main-menu-two__logo">
+          <a href="index.html"
+            ><img src="assets/images/resources/logo-2.png" alt=""
+          /></a>
+        </div>
+      </div>
+      <div class="main-menu-two__main-menu-box">
+        <a
+          [routerLink]=""
+          class="mobile-nav__toggler"
+          (click)="openHeader(open)"
+          ><i class="fa fa-bars"></i
+        ></a>
+        <app-menu (open)="openHeader($event)" [mobile]="false"></app-menu>
+      </div>
+      <div class="main-menu-two__right">
+        <div class="main-menu-two__search-btn-box">
+          <div class="main-menu-two__search-box">
+            <a
+              [routerLink]=""
+              (click)="searchPopUp()"
+              class="main-menu-two__search search-toggler icon-magnifying-glass"
+            ></a>
+          </div>
+          <div class="main-menu-two__btn-box">
+            <a [routerLink]="'appointment'" class="thm-btn main-menu-two__btn"
+              ><i class="icon-plus-symbol"></i>Prise De Rendez-vous</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

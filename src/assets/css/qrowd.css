@@ -21,20 +21,21 @@
   --qrowd-font: "Manrope", sans-serif;
   --qrowd-reey-font: "reeyregular";
   --qrowd-gray: #978c6c;
-  --qrowd-gray-rgb: 	151	140	108;
+  --qrowd-gray-rgb: 151 140 108;
   --qrowd-white: #ffffff;
   --qrowd-white-rgb: 255, 255, 255;
   --qrowd-base: #ffb703;
-  --qrowd-base-rgb: 255	183	3;
+  --qrowd-base-rgb: 255 183 3;
   --qrowd-black: #1a170a;
-  --qrowd-black-rgb: 	26	23	10;
+  --qrowd-black-rgb: 26 23 10;
   --qrowd-primary: #443102;
-  --qrowd-primary-rgb: 	68	49	2;
+  --qrowd-primary-rgb: 68 49 2;
   --qrowd-extra: #f7f7f2;
-  --qrowd-extra-rgb: 	68	49	2;
+  --qrowd-extra-rgb: 68 49 2;
   --qrowd-letter-spacing: -0.04em;
 }
-
+p {
+}
 .row {
   --bs-gutter-x: 30px;
 }
@@ -1152,7 +1153,7 @@ ul {
   transition: transform 500ms ease 500ms, visibility 500ms ease 500ms;
   transition: transform 500ms ease 500ms, visibility 500ms ease 500ms,
     -webkit-transform 500ms ease 500ms;
-  visibility: hidden;
+  visibility: visible;
 }
 
 .mobile-nav__wrapper .container {
@@ -3266,6 +3267,15 @@ ul {
   box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.07);
   padding: 26px 30px 20px;
 }
+.project-one__content_detail {
+  position: relative;
+  display: block;
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0px 10px 30px 0px rgba(0, 0, 0, 0.07);
+  padding: 26px 30px 20px;
+  height: 307px;
+}
 
 .project-one__tag {
   position: relative;
@@ -4627,7 +4637,7 @@ ul {
 .brand-one {
   position: relative;
   display: block;
-  padding: 112px 0 100px;
+  padding: 56px 0 50px;
 }
 
 .brand-one__title {
@@ -4681,12 +4691,12 @@ ul {
 .brand-one .swiper-slide img {
   -webkit-transition: 500ms;
   transition: 500ms;
-  opacity: 0.2;
+  opacity: 0.4;
   max-width: 100%;
 }
 
 .brand-one .swiper-slide img:hover {
-  opacity: 0.6;
+  opacity: 0.8;
 }
 
 .brand-one__nav {
@@ -7014,6 +7024,7 @@ ul {
   text-align: center;
   margin-bottom: 30px;
   z-index: 1;
+  height: 364px;
 }
 
 .services-one__single-inner {
@@ -7026,6 +7037,7 @@ ul {
   transition-duration: 0.5s;
   transition-property: all;
   z-index: 1;
+  height: 364px;
 }
 
 .services-one__single:hover .services-one__single-inner {
