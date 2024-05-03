@@ -1,7 +1,9 @@
 <div class="page-wrapper">
   <header class="main-header-two">
     <app-top-header></app-top-header>
+
     <app-nav-bar
+      [opened]="opened"
       (open)="openHeader($event)"
       (search)="openSearch($event)"
       [scrolled]="scrolled"
@@ -11,7 +13,7 @@
   <app-footer></app-footer>
 </div>
 
-<app-mobile-nav></app-mobile-nav>
+<app-mobile-nav [open]="opened"></app-mobile-nav>
 
 <app-search-pop-up
   [search]="search"

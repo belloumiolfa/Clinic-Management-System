@@ -5,7 +5,7 @@ import { gallery } from "../../Shared/FackeData/gallery";
 @Component({
   selector: "app-gallery-start",
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule,],
   templateUrl: "./gallery-start.component.html",
   styleUrl: "./gallery-start.component.css",
 })

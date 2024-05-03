@@ -16,11 +16,6 @@ export class MenuComponent {
 
   @Output() valueChange: EventEmitter<boolean> = new EventEmitter<boolean>();
 
-  open: boolean = false;
-  openHeader(open: boolean) {
-    this.valueChange.emit(!open);
-  }
-
   expand: boolean = false;
   expandSubLinks(arg0: any) {
     this.expand = !arg0;

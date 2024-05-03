@@ -15,6 +15,8 @@
     </div>
     <div class="contact-one__form-box">
       <form
+        [formGroup]="contactForm"
+        (ngSubmit)="onSubmit($event)"
         action="assets/inc/sendemail.php"
         class="contact-one__form contact-form-validated"
         novalidate="novalidate"
@@ -22,22 +24,42 @@
         <div class="row">
           <div class="col-xl-6">
             <div class="contact-form__input-box">
-              <input type="text" placeholder="Votre Nom" name="name" />
+              <input
+                type="text"
+                placeholder="Votre Nom"
+                formControlName="name"
+                name="name"
+              />
             </div>
           </div>
           <div class="col-xl-6">
             <div class="contact-form__input-box">
-              <input type="email" placeholder=" Adresse Email" name="email" />
+              <input
+                type="email"
+                placeholder=" Adresse Email"
+                formControlName="email"
+                name="email"
+              />
             </div>
           </div>
           <div class="col-xl-6">
             <div class="contact-form__input-box">
-              <input type="text" placeholder="Téléphone" name="phone" />
+              <input
+                type="text"
+                placeholder="Téléphone"
+                formControlName="phone"
+                name="phone"
+              />
             </div>
           </div>
           <div class="col-xl-6">
             <div class="contact-form__input-box">
-              <input type="text" placeholder="Subjet" name="subject" />
+              <input
+                type="text"
+                placeholder="Subjet"
+                formControlName="subject"
+                name="subject"
+              />
             </div>
           </div>
         </div>
@@ -45,6 +67,7 @@
           <div class="col-xl-12">
             <div class="contact-form__input-box text-message-box">
               <textarea
+                formControlName="message"
                 name="message"
                 placeholder="Ecrire votre messagae"
               ></textarea>

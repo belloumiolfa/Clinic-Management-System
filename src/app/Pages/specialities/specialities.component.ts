@@ -3,11 +3,12 @@ import { departments } from "../../Shared/FackeData/departments";
 import { CommonModule } from "@angular/common";
 import { RouterModule, RouterOutlet } from "@angular/router";
 import { HeaderPageComponent } from "../../Shared/header-page/header-page.component";
+import { ActionStartComponent } from "../../Components/action-start/action-start.component";
 
 @Component({
   selector: "app-specialities",
   standalone: true,
-  imports: [CommonModule, RouterModule, HeaderPageComponent, RouterOutlet],
+  imports: [CommonModule, RouterModule, HeaderPageComponent, RouterOutlet,ActionStartComponent],
   templateUrl: "./specialities.component.html",
   styleUrl: "./specialities.component.css",
 })

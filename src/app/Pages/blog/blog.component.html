@@ -1,100 +1,56 @@
 <app-header-page [title]="'Notre blog '" [father]="'Accueil'"></app-header-page>
 <section class="news-sidebar">
-    <div class="container">
-        <div class="row">
-            <div class="col-xl-8 col-lg-7">
-                <div class="blog-sidebar__left">
-                   <router-outlet></router-outlet>
-                  
-                </div>
-            </div>
-            <div class="col-xl-4 col-lg-5">
-                <div class="sidebar">
-                    <div class="sidebar__single sidebar__search">
-                        <form action="#" class="sidebar__search-form">
-                            <input type="search" placeholder="Recherchez ici ">
-                            <button type="submit"><i class="icon-magnifying-glass"></i></button>
-                        </form>
-                    </div>
-                    <div class="sidebar__single sidebar__post">
-                        <h3 class="sidebar__title">Dérniers Postes</h3>
-                        <ul class="sidebar__post-list list-unstyled">
-                            <li     *ngFor="let item of latest" 
-
-                            >
-                                <div class="sidebar__post-image">
-                                    <img [src]="item.image1" alt="">
-                                </div>
-                                <div class="sidebar__post-content">
-                                    <h3>
-                                        <span class="sidebar__post-content-meta">
-                                            <i class="fas fa-clock"></i>{{item.date}}</span>
-                                        <a [routerLink]="'/blog/'+item.id">
-                                            {{item.title}}</a>
-                                    </h3>
-                                </div>
-                            </li>
-                            
-                        </ul>
-                    </div>
-                    <div class="sidebar__single sidebar__category">
-                        <h3 class="sidebar__title">Categories</h3>
-                        <ul class="sidebar__category-list list-unstyled">
-                            <li *ngFor="let item of category">
-                                <a >{{item.name}}<span
-                                        class="icon-right-arrow"></span></a>
-                            </li>
-                            
-                        </ul>
-                    </div>
-                    <div class="sidebar__single sidebar__tags">
-                        <h3 class="sidebar__title">Tags</h3>
-                        <div class="sidebar__tags-list">
-                            <a *ngFor="let item of tags">{{item}}</a>
-                            
-                        </div>
-                    </div>
-                   <!--  <div class="sidebar__single sidebar__comments">
-                        <h3 class="sidebar__title">Comments</h3>
-                        <ul class="sidebar__comments-list list-unstyled">
-                            <li>
-                                <div class="sidebar__comments-icon">
-                                    <i class="fas fa-comment"></i>
-                                </div>
-                                <div class="sidebar__comments-text-box">
-                                    <p>A Wordpress Commenter <br> on Launch New Mobile App</p>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="sidebar__comments-icon">
-                                    <i class="fas fa-comment"></i>
-                                </div>
-                                <div class="sidebar__comments-text-box">
-                                    <p> <span>John Doe on</span> Template:</p>
-                                    <h5>Comments</h5>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="sidebar__comments-icon">
-                                    <i class="fas fa-comment"></i>
-                                </div>
-                                <div class="sidebar__comments-text-box">
-                                    <p>A Wordpress Commenter <br> on Launch New Mobile App</p>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="sidebar__comments-icon">
-                                    <i class="fas fa-comment"></i>
-                                </div>
-                                <div class="sidebar__comments-text-box">
-                                    <p> <span>John Doe</span> on Template:</p>
-                                    <h5>Comments</h5>
-                                </div>
-                            </li>
-                        </ul>
-                    </div> -->
-                </div>
-            </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-xl-8 col-lg-7">
+        <div class="blog-sidebar__left">
+          <router-outlet></router-outlet>
         </div>
+      </div>
+      <div class="col-xl-4 col-lg-5">
+        <div class="sidebar">
+          <div class="sidebar__single sidebar__search">
+            <form action="#" class="sidebar__search-form">
+              <input type="search" placeholder="Recherchez ici " />
+              <button type="submit">
+                <i class="icon-magnifying-glass"></i>
+              </button>
+            </form>
+          </div>
+          <div class="sidebar__single sidebar__post">
+            <h3 class="sidebar__title">Dérniers Postes</h3>
+            <ul class="sidebar__post-list list-unstyled">
+              <li *ngFor="let item of latest">
+                <div class="sidebar__post-image">
+                  <img [src]="item.image1" alt="" />
+                </div>
+                <div class="sidebar__post-content">
+                  <h3>
+                    <span class="sidebar__post-content-meta">
+                      <i class="fas fa-clock"></i>{{ item.date }}</span
+                    >
+                    <a [routerLink]="'/blog/' + item.id"> {{ item.title }}</a>
+                  </h3>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="sidebar__single sidebar__category">
+            <h3 class="sidebar__title">Categories</h3>
+            <ul class="sidebar__category-list list-unstyled">
+              <li *ngFor="let item of category">
+                <a>{{ item.name }}<span class="icon-right-arrow"></span></a>
+              </li>
+            </ul>
+          </div>
+          <div class="sidebar__single sidebar__tags">
+            <h3 class="sidebar__title">Tags</h3>
+            <div class="sidebar__tags-list">
+              <a *ngFor="let item of tags">{{ item }}</a>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
+  </div>
 </section>

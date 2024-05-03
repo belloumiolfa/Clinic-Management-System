@@ -34,8 +34,7 @@
   --qrowd-extra-rgb: 68 49 2;
   --qrowd-letter-spacing: -0.04em;
 }
-p {
-}
+
 .row {
   --bs-gutter-x: 30px;
 }
@@ -9576,7 +9575,8 @@ ul {
 
 .contact-form__input-box input[type="text"],
 .contact-form__input-box input[type="password"],
-.contact-form__input-box input[type="email"] {
+.contact-form__input-box input[type="email"],
+.contact-form__input-box input[type="date"] {
   height: 60px;
   width: 100%;
   border: none;
@@ -9589,8 +9589,21 @@ ul {
   display: block;
   font-weight: 500;
 }
-
-.contact-form__input-box textarea {
+/* .nice-select-update {
+  height: 60px;
+  width: 100%;
+  border: none;
+  background-color: var(--qrowd-extra);
+  padding-left: 30px;
+  padding-right: 30px;
+  outline: none;
+  font-size: 14px;
+  color: var(--qrowd-gray);
+  display: block;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+ */.contact-form__input-box textarea {
   font-size: 14px;
   color: var(--qrowd-gray);
   height: 190px;

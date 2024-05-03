@@ -18,6 +18,8 @@ import { MenuComponent } from "../menu/menu.component";
 })
 export class NavBarComponent {
   @Input() scrolled!: boolean;
+  @Input() opened!: boolean;
+  
   @Output() open = new EventEmitter<boolean>();
   @Output() search = new EventEmitter<boolean>();
 

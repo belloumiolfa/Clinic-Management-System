@@ -1,1 +1,55 @@
-<p>speciality-detail works!</p>
+<!--Event Details Start-->
+<section class="event-details">
+  <div class="container">
+    <div class="row">
+      <div class="event-details__img">
+        <img [src]="speciality.imageDetail" alt="" />
+        <!--         <div class="event-details__date">
+          <p>23 May, 2022</p>
+        </div>
+ -->
+      </div>
+    </div>
+    <div class="event-details__bottom">
+      <div class="row">
+        <div class="col-xl-8 col-lg-7">
+          <div class="event-details__left">
+            <div class="event-details__content-one">
+              <h3 class="event-details__content-one-title">
+                {{ speciality.subtitle }}
+              </h3>
+              <p
+                style="margin-top: 15px"
+                [class]="'event-details__content-one-text-' + item.id"
+                *ngFor="
+                  let item of speciality.featureDetails;
+                  let index = index
+                "
+              >
+                {{ item }}
+                <br />
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-4 col-lg-5">
+          <div class="event-details__sidebar">
+            <div class="shop-category product__sidebar-single">
+              <ul class="list-unstyled">
+                <li
+                  [class]="selected == item.id ? 'active' : ''"
+                  *ngFor="let item of departments"
+                >
+                  <a [routerLink]="'/specialities/' + item.id">{{
+                    item.subtitle
+                  }}</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--Event Details End-->

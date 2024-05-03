@@ -1,13 +1,14 @@
 export const departments = [
   {
     id: "2",
-    delay:100,
+    delay: 100,
     title: "Endodontie ",
     subtitle: "Traitement Endodontie",
     icon: "assets/images/icon/root-canal.png",
     description:
       "Se concentre sur l'étude et le traitement des affections de la pulpe dentaire et des tissus qui entourent la racine d'une dent,  la partie interne de la dent. ",
     image: "assets/images/departments/endodontie.png",
+    imageDetail: "assets/images/events/endodontie.png",
     /*     featureTitle: "Aspects importants de l'endodontie",
     features: [
       'Traitement de canal radiculaire ',
@@ -38,13 +39,15 @@ export const departments = [
   },
   {
     id: "4",
-    delay:200,
+    delay: 200,
     title: " Buccale",
     subtitle: "Médecine buccale",
     icon: "assets/images/icon/dental-surgery.png",
     description:
       "Le traitement des affections médicales et chirurgicales liées à la cavité buccale et aux structures faciales avoisinantes.",
     image: "assets/images/departments/médecine et chirurgie buccale.png",
+    imageDetail: "assets/images/events/médecine et chirurgie buccale.png",
+
     /*     featureTitle: ' Aspects clés de Médecine et chirurgie buccale ',
     features: [
       'Chirurgie buccale',
@@ -77,13 +80,15 @@ export const departments = [
   },
   {
     id: "3",
-    delay:300,
+    delay: 300,
     title: "Orthodontie",
     subtitle: "Traitement Orthodontie",
     icon: "assets/images/icon/braces.png",
     description:
       "L’orthodontie traite la mauvaise posture des dents et peut également être utilisée à des fins esthétiques si la personne souhaite avoir un meilleur sourire.",
     image: "assets/images/departments/orthodontie.png",
+    imageDetail: "assets/images/events/orthodontie.png",
+
     /*     featureTitle: "Aspects clés de l'orthodontie",
     features: [
       'Évaluation initiale',
@@ -115,13 +120,15 @@ export const departments = [
   },
   {
     id: "5",
-    delay:400,
+    delay: 400,
     title: "Odontologie pédiatrique",
     subtitle: "Odontologie pédiatrique",
     icon: "assets/images/icon/happy-tooth.png",
     description:
       "Se consacre à la prise en charge de la santé bucco-dentaire des enfants, des nourrissons à l'adolescence. ",
     image: "assets/images/departments/pédiatrique.png",
+    imageDetail: "assets/images/events/pédiatrique.png",
+
     /*     featureTitle: " Aspects clés de l'odontologie pédiatrique ",
     features: [
       'Prévention et éducation',
@@ -154,13 +161,15 @@ export const departments = [
   },
   {
     id: "6",
-    delay:500,
+    delay: 500,
     title: "Implantologie",
     subtitle: "Implantologie Permanente",
     icon: "assets/images/icon/implant.png",
     description:
       " L’implantologie s’occupe de l’implantation permanente de dents artificielles dans la mâchoire. Ces nouvelles dents ressemblent et fonctionnent comme les vraies.",
     image: "assets/images/departments/implantologie.png",
+    imageDetail: "assets/images/events/implantologie.png",
+
     /*     featureTitle: "Aspects importants de l'implantologie:",
     features: [
       'Planification',
@@ -192,13 +201,15 @@ export const departments = [
   },
   {
     id: "7",
-    delay:600,
+    delay: 600,
     title: "urgence",
     subtitle: "Soins d'urgence",
     icon: "assets/images/icon/dentist.png",
     description:
       "Traiter des problèmes dentaires inattendus ou des douleurs aiguës qui nécessitent une intervention immédiate.",
     image: "assets/images/departments/urgence.png",
+    imageDetail: "assets/images/events/urgence.png",
+
     /*     featureTitle:
       "Situations courantes qui pourraient nécessiter des soins dentaires d'urgence ",
     features: [
@@ -231,13 +242,15 @@ export const departments = [
   },
   {
     id: "1",
-    delay:700,
+    delay: 700,
     title: "Soins  ",
     subtitle: "Soins conservateurs",
     icon: "assets/images/icon/dental-care.png",
     description:
       "Se réfèrent aux procédures visant à traiter les problèmes dentaires tout en préservant autant que possible la structure naturelle de la dent. ",
     image: "assets/images/departments/soins-conservateurs.png",
+        imageDetail: "assets/images/events/soins-conservateurs.png",
+
     /*     featureTitle: 'Aspects des soins conservateurs en dentisterie',
     features: [
       'Examen préventif',

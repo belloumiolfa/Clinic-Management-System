@@ -18,10 +18,10 @@
         <a
           [routerLink]=""
           class="mobile-nav__toggler"
-          (click)="openHeader(open)"
+          (click)="openHeader(opened)"
           ><i class="fa fa-bars"></i
         ></a>
-        <app-menu (open)="openHeader($event)" [mobile]="false"></app-menu>
+        <app-menu [mobile]="false"></app-menu>
       </div>
       <div class="main-menu-two__right">
         <div class="main-menu-two__search-btn-box">

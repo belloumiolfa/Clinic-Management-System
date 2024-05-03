@@ -1,1 +1,184 @@
-<p>appointment works!</p>
+<app-header-page
+  [title]="'Contactez nous '"
+  [father]="'Accueil'"
+></app-header-page>
+
+<!--Contact One Start-->
+<section class="contact-one">
+  <div class="container">
+    <div class="section-title text-center">
+      <span class="section-title__tagline">Obtenez Un Rendez-Vous</span>
+      <h2 class="section-title__title">
+        Obtenez une consultation <br />
+        à tout moment
+      </h2>
+    </div>
+    <div class="contact-one__form-box">
+      <form
+        [formGroup]="appoinmentForm"
+        (ngSubmit)="onSubmit($event)"
+        class="contact-one__form contact-form-validated"
+        novalidate="novalidate"
+      >
+        <div class="row">
+          <div class="col-xl-6">
+            <div class="contact-form__input-box">
+              <input
+                type="text"
+                placeholder="Votre Nom & prénom"
+                formControlName="name"
+                name="name"
+              />
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="contact-form__input-box">
+              <input
+                type="email"
+                placeholder=" Adresse Email"
+                formControlName="email"
+                name="email"
+              />
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="contact-form__input-box">
+              <input
+                type="text"
+                placeholder="Téléphone"
+                formControlName="phone"
+                name="phone"
+              />
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div class="contact-form__input-box">
+              <input
+                type="date"
+                placeholder="Date "
+                formControlName="date"
+                name="date"
+              />
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div
+              (click)="openSelectSexe(openSex)"
+              [class]="openSex ? 'nice-select wide open' : 'nice-select wide'"
+              tabindex="0"
+              style="
+                height: 60px;
+                width: 100%;
+                border: none;
+                background-color: var(--qrowd-extra);
+                padding-left: 30px;
+                padding-right: 30px;
+                outline: none;
+                font-size: 14px;
+                color: var(--qrowd-gray);
+                display: block;
+                font-weight: 500;
+                margin-bottom: 20px;
+              "
+            >
+              <!--  <ng-container *ngIf="selectedSex === ''; else elseTemplate">
+                <span class="current">Sexe</span>
+              </ng-container>
+              <ng-template #elseTemplate>
+                <span class="current">{{ selectedSex }}</span>
+              </ng-template> -->
+              <span class="current">Sexe</span>
+
+              <ul
+                class="list"
+                [style]="openSex ? 'display: block' : 'display: none'"
+              >
+                <li
+                  [attr.data-value]="selectedSex"
+                  [attr.data-display]="selectedSex"
+                  class="option selected focus"
+                >
+                  {{ selectedSex }}
+                </li>
+                <li
+                  class="option"
+                  *ngFor="let item of genders"
+                  (click)="selectSex(item)"
+                >
+                  {{ item }}
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-xl-6">
+            <div
+              (click)="openSelectService(openService)"
+              [class]="
+                openService ? 'nice-select wide open' : 'nice-select wide'
+              "
+              tabindex="0"
+              style="
+                height: 60px;
+                width: 100%;
+                border: none;
+                background-color: var(--qrowd-extra);
+                padding-left: 30px;
+                padding-right: 30px;
+                outline: none;
+                font-size: 14px;
+                color: var(--qrowd-gray);
+                display: block;
+                font-weight: 500;
+                margin-bottom: 20px;
+              "
+            >
+              <!-- <ng-container *ngIf="selectedService === ''; else elseTemplate">
+                <span class="current">Services</span>
+              </ng-container>
+              <ng-template #elseTemplate>
+                <span class="current">{{ selectedService }}</span>
+              </ng-template> -->
+              <span class="current">Services</span>
+
+              <ul
+                class="list"
+                [style]="openService ? 'display: block' : 'display: none'"
+              >
+                <li
+                  [attr.data-value]="selectedService"
+                  [attr.data-display]="selectedService"
+                  class="option selected focus"
+                >
+                  {{ selectedService }}
+                </li>
+                <li
+                  class="option"
+                  *ngFor="let item of departments"
+                  (click)="selectService(item.title)"
+                >
+                  {{ item.title }}
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-xl-12">
+            <br />
+
+            <div class="contact-form__btn-box">
+              <button
+                type="submit"
+                class="thm-btn contact-form__btn"
+                [disabled]="!appoinmentForm.valid"
+              >
+                Envoyer
+              </button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+<!--Contact One End-->

@@ -1,5 +1,5 @@
 import { CommonModule } from "@angular/common";
-import { Component } from "@angular/core";
+import { Component, Input } from "@angular/core";
 import { RouterModule } from "@angular/router";
 import { contact } from "../../Shared/FackeData/contact";
 import { MenuComponent } from "../menu/menu.component";
@@ -13,8 +13,8 @@ import { MenuComponent } from "../menu/menu.component";
 })
 export class MobileNavComponent {
   contact = contact;
-  open: boolean = false;
-
+  @Input() open!: boolean;
+  
   openHeader(open: any) {
     this.open = !open;
   }

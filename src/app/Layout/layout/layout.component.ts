@@ -33,10 +33,10 @@ export class LayoutComponent {
   contact = contact;
   links = links;
 
-  open: boolean = false;
+  opened!: boolean;
 
   openHeader(open: any) {
-    this.open = !open;
+    this.opened = open;
   }
 
   search: boolean = false;

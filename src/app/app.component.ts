@@ -1,3 +1,4 @@
+import { NoopAnimationPlayer } from "@angular/animations";
 import { Component } from "@angular/core";
 import { RouterOutlet } from "@angular/router";
 import { NgwWowModule, NgwWowService } from "ngx-wow";
@@ -14,5 +15,5 @@ export class AppComponent {
 
   constructor(private wowService: NgwWowService) {
     this.wowService.init();
-   }
- }
+  }
+}

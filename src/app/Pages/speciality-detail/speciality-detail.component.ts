@@ -1,24 +1,24 @@
 import { Component } from "@angular/core";
-import { ActivatedRoute } from "@angular/router";
-import { postes } from "../../Shared/FackeData/blogPostes";
+import { ActivatedRoute, RouterModule } from "@angular/router";
 import { departments } from "../../Shared/FackeData/departments";
+import { CommonModule } from "@angular/common";
 
 @Component({
   selector: "app-speciality-detail",
   standalone: true,
-  imports: [],
+  imports: [CommonModule, RouterModule],
   templateUrl: "./speciality-detail.component.html",
   styleUrl: "./speciality-detail.component.css",
 })
 export class SpecialityDetailComponent {
+  selected!: string;
+  departments = departments;
   speciality!: any;
   constructor(private activatedRoute: ActivatedRoute) {
     this.activatedRoute.params.subscribe((params) => {
       const id = params["id"];
-      console.log(id);
-
+      this.selected = id;
       this.speciality = departments.filter((p) => p.id === id)[0];
-      console.log(this.speciality);
     });
   }
 }
