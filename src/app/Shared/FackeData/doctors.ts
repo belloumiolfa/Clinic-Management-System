@@ -1,64 +1,5 @@
 export const doctors = [
-  {
-    id: '1',
-    delay:100,
-    title: '',
-    fullName: 'Monica CACAU',
-    speciality: 'Assistante Dentaire',
-    image: 'assets/images/team/Monica_CACAU.jpg',
-    email: '',
-    phone: '',
-    description:
-      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
-  },
-  {
-    id: '2',
-    delay:200,
-    title: '',
-    fullName: 'Mihaela ACINTE',
-    speciality: 'Assistante Dentaire',
-    image: 'assets/images/team/Mihaela_ACINTE.jpg',
-    email: '',
-    phone: '',
-    description:
-      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
-  },
-  {
-    id: '3',
-    delay:300,
-    title: '',
-    fullName: 'Oana Raluca VOICU',
-    speciality: 'Assistante Dentaire',
-    image: 'assets/images/team/Raluca.jpg',
-    email: '',
-    phone: '',
-    description:
-      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
-  },
-/*   {
-    id: '4',
-    delay:400,
-    title: '',
-    fullName: 'Ikrame ZIANI',
-    speciality: 'Assistante Stagiaire',
-    image: 'assets/images/team/Ikrame ZIANI.jpg',
-    email: '',
-    phone: '',
-    description:
-      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
-  }, */
-  {
-    id: '5',
-    delay:400,
-    title: '',
-    fullName: 'Ana Simona CALIMAN',
-    speciality: 'Assistante Dentaire',
-    image: 'assets/images/team/Ana Simona CALIMAN.jpg',
-    email: '',
-    phone: '',
-    description:
-      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
-  },
+ 
   {
     id: '6',
     delay:500,
@@ -198,6 +139,66 @@ export const doctors = [
     fullName: 'Ourdia',
     speciality: 'Assistante Dentaire',
     image: 'assets/images/team/Ourdia.jpg',
+    email: '',
+    phone: '',
+    description:
+      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
+  },
+  {
+    id: '1',
+    delay:100,
+    title: '',
+    fullName: 'Monica CACAU',
+    speciality: 'Assistante Dentaire',
+    image: 'assets/images/team/Monica_CACAU.jpg',
+    email: '',
+    phone: '',
+    description:
+      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
+  },
+  {
+    id: '2',
+    delay:200,
+    title: '',
+    fullName: 'Mihaela ACINTE',
+    speciality: 'Assistante Dentaire',
+    image: 'assets/images/team/Mihaela_ACINTE.jpg',
+    email: '',
+    phone: '',
+    description:
+      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
+  },
+  {
+    id: '3',
+    delay:300,
+    title: '',
+    fullName: 'Oana Raluca VOICU',
+    speciality: 'Assistante Dentaire',
+    image: 'assets/images/team/Raluca.jpg',
+    email: '',
+    phone: '',
+    description:
+      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
+  },
+/*   {
+    id: '4',
+    delay:400,
+    title: '',
+    fullName: 'Ikrame ZIANI',
+    speciality: 'Assistante Stagiaire',
+    image: 'assets/images/team/Ikrame ZIANI.jpg',
+    email: '',
+    phone: '',
+    description:
+      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
+  }, */
+  {
+    id: '5',
+    delay:400,
+    title: '',
+    fullName: 'Ana Simona CALIMAN',
+    speciality: 'Assistante Dentaire',
+    image: 'assets/images/team/Ana Simona CALIMAN.jpg',
     email: '',
     phone: '',
     description:

@@ -1,26 +1,32 @@
 <!--Gallery One Start-->
 <section class="gallery-one">
-  <div class="container">
-    <ul class="list-unstyled gallery-one__list">
-      <!--Gallery One Single Start-->
-      <li
-        class="gallery-one__single wow fadeInLeft"
-        [attr.data-wow-delay]="item.delay + 'ms'"
-        *ngFor="let item of gallery"
-      >
-        <div class="gallery-one__img">
-          <img [src]="item.url" alt="" />
-          <div class="gallery-one__icon">
-            <a class="img-popup" [href]="item.url"
-              ><span class="icon-plus-symbol"></span
-            ></a>
-          </div>
-        </div>
-      </li>
-      <!--Gallery One Single End-->
+  <div class="container">    
+    
+ 
+        <lightgallery [settings]="settings" [onBeforeSlide]="onBeforeSlide" class="list-unstyled gallery-one__list" >
+          <a [href]="item.url" class="gallery-one__single wow fadeInLeft"
+          [attr.data-wow-delay]="item.delay + 'ms'"
+          *ngFor="let item of gallery">
+           
+            <div class="gallery-one__img">
+              <img [src]="item.url" alt="" />
+              <div class="gallery-one__icon">
+                <a class="img-popup" [href]="item.url"
+                  ><span class="icon-plus-symbol"></span
+                ></a>
+              </div>
+            </div>
+         </a>
+           
+        </lightgallery>
 
-      <!--Gallery One Single End-->
-    </ul>
+ 
+    <p class="categories-two__bottom-text">
+    Notre galerie estplus qu'une simple exposition de procédures dentaires; C'est une 
+    <span> <a [routerLink]="'/gallery'">clélébration des histoires individuelles.</a></span>
+
+  </p>
   </div>
+  
 </section>
 <!--Gallery One End-->

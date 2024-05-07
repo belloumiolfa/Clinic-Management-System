@@ -1,0 +1,72 @@
+<app-header-page
+  [title]="'Notre galerie '"
+  [father]="'Accueil'"
+></app-header-page>
+<section class="project-three" id="project">
+    <div class="container">
+        <div class="project-three__top">
+            <div class="row">
+                <div class="col-xl-7 col-lg-7">
+                    <div class="project-three__top-left">
+                        <div class="section-title text-left">
+                            <span class="section-title__tagline">Rejoindre nous </span>
+                            <h2 class="section-title__title">Explorer nos meilleurs  <br> moments </h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-5 col-lg-5">
+                    <div class="project-three__top-right">
+                        <ul class="project-three__filter style1 post-filter list-unstyled clearfix">
+                            <li class="active" (click)="galleryFilter('')"><span
+                                    class="filter-text">Tous</span>
+                            </li>
+                            <li ><span class="filter-text" (click)="galleryFilter('service')">Services</span></li>
+                            <li ><span class="filter-text" (click)="galleryFilter('Matérielle')">Matérielle</span></li>
+                            <li ><span class="filter-text" (click)="galleryFilter('department')">Spécialités</span></li>
+                            <li ><span class="filter-text" (click)="galleryFilter('team')">Equipe</span></li>
+                            <li  ><span class="filter-text" (click)="galleryFilter('other')">Cas  </span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+           
+        <!--Gallery Page Start-->
+        <section class="gallery-page">
+          <div class="container">
+            <div class="row">
+
+              <!-- <ngx-masonry
+              gallerize
+              [options]="masonryOptions"
+              [ordered]="true"
+              id="portfolio-grid"
+              class="gallery-items colums-3"
+
+            > -->
+            <lightgallery
+            [settings]="settings"
+            [onBeforeSlide]="onBeforeSlide"
+            alignThumbnails="right"
+          >
+                <!--Gallery Page Single Start-->
+                <div class="col-xl-4 col-lg-6 col-md-6"  *ngFor="let image of images" ngxMasonryItem>
+                  <div class="gallery-page__single">
+                      <div class="gallery-page__img">
+                          <img [src]="image.url" alt="">
+                          <div class="gallery-page__icon">
+                              <a class="img-popup" [href]="image.url"><span
+                                      class="icon-plus-symbol"></span></a>
+                          </div>
+                      </div>
+                  </div>
+                </div></lightgallery>
+<!--              </ngx-masonry>
+ -->                 
+              </div>
+            </div>
+      </section>
+    <!--Gallery Page End-->
+      </div>
+</section>
+            

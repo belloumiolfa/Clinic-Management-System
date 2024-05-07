@@ -26,10 +26,10 @@
   --qrowd-white-rgb: 255, 255, 255;
   --qrowd-base: #ffb703;
   --qrowd-base-rgb: 255 183 3;
-  --qrowd-black: #1a170a;
-  --qrowd-black-rgb: 26 23 10;
-  --qrowd-primary: #443102;
-  --qrowd-primary-rgb: 68 49 2;
+  --qrowd-black: #080703;
+  --qrowd-black-rgb: 3 3 1;
+  --qrowd-primary: #000;
+  --qrowd-primary-rgb: 0 0 0;
   --qrowd-extra: #f7f7f2;
   --qrowd-extra-rgb: 68 49 2;
   --qrowd-letter-spacing: -0.04em;
@@ -2541,7 +2541,7 @@ ul {
 
 .main-slider-two .container {
   position: relative;
-  padding-top: 320px;
+  padding-top: 220px;
   padding-bottom: 180px;
   z-index: 30;
 }
@@ -6876,12 +6876,12 @@ ul {
 .brand-two .swiper-slide img {
   -webkit-transition: 500ms;
   transition: 500ms;
-  opacity: 0.2;
+  opacity: 1;
   max-width: 100%;
 }
 
 .brand-two .swiper-slide img:hover {
-  opacity: 0.6;
+  opacity: 0.4;
 }
 
 /*--------------------------------------------------------------

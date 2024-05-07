@@ -4,7 +4,7 @@ import { RouterModule } from "@angular/router";
 @Component({
   selector: "app-main-slider-start",
   standalone: true,
-  imports: [RouterModule],
+  imports: [RouterModule, ],
   templateUrl: "./main-slider-start.component.html",
   styleUrl: "./main-slider-start.component.css",
 })

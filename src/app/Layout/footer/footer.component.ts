@@ -3,6 +3,7 @@ import { Component } from "@angular/core";
 import { RouterModule } from "@angular/router";
 import { contact } from "../../Shared/FackeData/contact";
 import { links } from "../../Shared/FackeData/links";
+import { departments } from "../../Shared/FackeData/departments";
 
 @Component({
   selector: "app-footer",
@@ -14,4 +15,5 @@ import { links } from "../../Shared/FackeData/links";
 export class FooterComponent {
   contact = contact;
   links = links;
+  department=departments
 }
