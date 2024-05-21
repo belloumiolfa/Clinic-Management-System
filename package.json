@@ -21,6 +21,7 @@
     "animate.css": "^4.1.1",
     "bootstrap": "^5.3.3",
     "lightgallery": "^2.7.2",
+    "ngx-masonry": "^14.0.1",
     "ngx-owl-carousel-o": "^17.0.0",
     "ngx-wow": "^2.0.1",
     "nice-select2": "^2.2.0",

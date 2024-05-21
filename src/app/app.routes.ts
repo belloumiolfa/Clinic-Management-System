@@ -12,7 +12,7 @@ import { PostDetailComponent } from "./Pages/post-detail/post-detail.component";
 import { SpecialityListComponent } from "./Pages/speciality-list/speciality-list.component";
 import { SpecialityDetailComponent } from "./Pages/speciality-detail/speciality-detail.component";
 import { GalleryComponent } from "./Pages/gallery/gallery.component";
-
+import { SoinsComponent } from "./Pages/soins/soins.component";
 export const routes: Routes = [
   {
     path: "",
@@ -40,6 +40,7 @@ export const routes: Routes = [
       },
       { path: "contact", component: ContactComponent },
       { path: "gallery", component: GalleryComponent },
+      { path: "soins", component: SoinsComponent },
     ],
   },
 ];

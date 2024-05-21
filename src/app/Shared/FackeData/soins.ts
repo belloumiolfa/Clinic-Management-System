@@ -104,7 +104,7 @@ export const soins = [
     id: "4",
     delay:400,
     title: "Appareillage orthodontique fixe et gouttières",
-    subtitle: "Appareillage",
+    subtitle: "Appareillage  orhthodentique",
     description:
       "Solutions orthodontiques avancées pour un sourire aligné, mettant l'accent sur le confort du patient et des résultats remarquables.",
     lightIcon: "assets/images/icon/light/braces.png",
@@ -201,4 +201,42 @@ export const soins = [
       },
     ],
   },
+
+  {
+    id: "7",
+    delay:500,
+    title: "Implantologie aux soins",
+    subtitle: "  Implantologie",
+    description:
+    " L’implantologie s’occupe de l’implantation permanente de dents artificielles dans la mâchoire. Ces nouvelles dents ressemblent et fonctionnent comme les vraies.",
+    lightIcon: "assets/images/icon/light/dental-insurance.png",
+    icon: "assets/images/icon/dental-insurance.png",
+    image: "assets/images/soins/dentisterie esthétique.png",
+
+  
+
+    caracters: [
+      {
+        title: " Consultation esthétique",
+        description:
+          " Une consultation approfondie est menée pour comprendre les objectifs esthétiques du patient, évaluant les options disponibles pour améliorer l'apparence du sourire.",
+      },
+      {
+        title: " Planification du traitement",
+        description:
+          " Un plan de traitement est élaboré en fonction des besoins esthétiques du patient, intégrant des procédures telles que le blanchiment, les facettes ou la correction des imperfections.",
+      },
+      {
+        title: " Intervention esthétique",
+        description:
+          " Les procédures esthétiques, qu'il s'agisse de blanchiment dentaire, de pose de facettes ou d'autres interventions, sont réalisées avec précision pour garantir des résultats esthétiques naturels.",
+      },
+      {
+        title: "Suivi et entretien ",
+        description:
+          " Après les procédures esthétiques, des conseils sont fournis pour l'entretien à domicile et des rendez-vous de suivi sont programmés pour assurer la longévité et la satisfaction continue des résultats esthétiques.",
+      },
+    ],
+  },
+
 ];

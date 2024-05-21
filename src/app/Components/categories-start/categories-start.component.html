@@ -1,24 +1,30 @@
 <!--Categories Two Start-->
+<!--Categories Two Start-->
 <section class="categories-two">
   <div class="container">
     <div class="section-title text-center">
       <span class="section-title__tagline">Explorer les soins </span>
       <h2 class="section-title__title">
-        Vérifiez quelle soins <br />
-        Vous Inter
+        Vérifiez quels soins <br />
+        vous intéressent.
       </h2>
     </div>
     <div class="categories-two__bottom">
       <div class="categories-two__bottom-inner">
         <div class="row">
           <div
-            *ngFor="let item of soins"
-            class="col-xl-2 col-lg-4 col-md-6 wow fadeInLeft"
+          *ngFor="let item of soins; let i = index"
+          [ngClass]="{
+            'col-xl-3 col-lg-4 col-md-6 col-sm-12 wow fadeInLeft': true,
+            'margin-custom': i === 4
+          }"
+          [ngStyle]="i === 4 ? {'margin-left': '150px'} : {}"
+            class="col-xl-3 col-lg-4 col-md-6 col-sm-12 wow fadeInLeft"
             [attr.data-wow-delay]="item.delay + 'ms'"
           >
-            <div class="categories-two__single">
+            <div class="categories-two__single" style="height: 190px;">
               <div class="categories-two__icon">
-                <span class=" ">
+                <span>
                   <img [src]="item.icon" alt="" />
                 </span>
               </div>
@@ -28,11 +34,13 @@
         </div>
       </div>
       <p class="categories-two__bottom-text">
-        Découvrez des soins pour vous et obtenez de bonnes recommandations
-        lorsque vous
-        <span>sélectionnez vos intéréts.</span>
+        Découvrez des soins pour vous et obtenez de bonnes recommandations lorsque vous
+        
+        <span [routerLink]="'/soins'">  <a [routerLink]="'/soins'" style="color: inherit; text-decoration: none;">  sélectionnez vos intéréts. </a></span>
+      
       </p>
     </div>
   </div>
 </section>
+
 <!--Categories Two End-->

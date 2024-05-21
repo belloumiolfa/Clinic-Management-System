@@ -1,7 +1,7 @@
 import { Component } from '@angular/core';
 import { HeaderPageComponent } from '../../Shared/header-page/header-page.component';
 import { CommonModule } from '@angular/common';
-// light gallery plugins
+
 import lgZoom from 'lightgallery/plugins/zoom';
 import lgThumbnail from 'lightgallery/plugins/thumbnail';
 import lgvideo from 'lightgallery/plugins/video';
@@ -49,35 +49,34 @@ export class GalleryComponent {
   masonryOptions = {
     horizontalOrder: false,
   };
+
   
-  settings = {
+  
+/*  settings = {
     counter: false,
-    plugins: [lgZoom],}
+    plugins: [lgZoom],} */
   
-/*   settings = {
-    captions: false,
-    lastRow: 'hide',
-    rowHeight: 180,
-    margins: 5,
-    plugins: [
-      lgZoom,
-      lgThumbnail,
-      lgvideo,
-      lgfullscreen,
-      lghash,
-      lgautoplay,
-      lgrotate,
-      lgshare,
-      lgpager,
-    ],
-    pager: false,
-    mobileSettings: {
-      thumbnail: false,
-      controls: false,
-      pager: false,
-    },
-  };
- */  
+    settings = {
+      counter: false,
+      plugins: [
+        lgZoom,
+        lgThumbnail,
+        lgvideo,
+        lgfullscreen,
+        lghash,
+        lgautoplay,
+        lgrotate,
+        lgshare,
+        lgpager
+      ],
+      pager: true,
+      mobileSettings: {
+        thumbnail: false,
+        controls: false,
+        pager: false,
+      },
+    };
+ 
   onBeforeSlide = (detail: BeforeSlideDetail): void => {
     const { index, prevIndex } = detail;
     console.log(index, prevIndex);

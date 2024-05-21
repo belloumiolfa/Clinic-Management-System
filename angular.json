@@ -24,11 +24,21 @@
               "node_modules/ngx-owl-carousel-o/lib/styles/prebuilt-themes/owl.carousel.min.css",
               "node_modules/ngx-owl-carousel-o/lib/styles/prebuilt-themes/owl.theme.default.min.css",
               "node_modules/nice-select2/dist/css/nice-select2.css",
-              "src/styles.css"
+              "src/styles.css",
+              "node_modules/lightgallery/css/lightgallery.css",
+              "node_modules/lightgallery/css/lg-zoom.css",
+              "node_modules/lightgallery/css/lg-thumbnail.css",
+              "node_modules/lightgallery/css/lg-fullscreen.css",
+              "node_modules/lightgallery/css/lg-video.css",
+              "node_modules/lightgallery/css/lg-rotate.css",
+              "node_modules/lightgallery/css/lg-share.css",
+              "node_modules/lightgallery/css/lg-pager.css"
             ],
             "scripts": [
               "node_modules/wowjs/dist/wow.js",
-              "node_modules/nice-select2/dist/js/nice-select2.js"
+              "node_modules/nice-select2/dist/js/nice-select2.js",
+
+              "node_modules/lightgallery/lightgallery.min.js"
             ]
           },
           "configurations": {
@@ -79,8 +89,12 @@
             "polyfills": ["zone.js", "zone.js/testing"],
             "tsConfig": "tsconfig.spec.json",
             "assets": ["src/favicon.ico", "src/assets"],
-            "styles": ["src/styles.css"],
-            "scripts": []
+            "styles": ["src/styles.css"
+          
+          ],
+            "scripts": [
+              
+            ]
           }
         }
       }

@@ -36,33 +36,38 @@
           <div class="container">
             <div class="row">
 
-              <!-- <ngx-masonry
-              gallerize
+              <ngx-masonry
               [options]="masonryOptions"
               [ordered]="true"
               id="portfolio-grid"
-              class="gallery-items colums-3"
-
-            > -->
-            <lightgallery
-            [settings]="settings"
-            [onBeforeSlide]="onBeforeSlide"
-            alignThumbnails="right"
-          >
-                <!--Gallery Page Single Start-->
-                <div class="col-xl-4 col-lg-6 col-md-6"  *ngFor="let image of images" ngxMasonryItem>
-                  <div class="gallery-page__single">
-                      <div class="gallery-page__img">
-                          <img [src]="image.url" alt="">
-                          <div class="gallery-page__icon">
-                              <a class="img-popup" [href]="image.url"><span
-                                      class="icon-plus-symbol"></span></a>
-                          </div>
-                      </div>
+              class="gallery-items columns-3"
+            >
+              <div class="col-xl-4 col-lg-6 col-md-6" *ngFor="let image of images" ngxMasonryItem>
+                <div class="gallery-page__single">
+                  <div class="gallery-page__img">
+                    <img [src]="image.url" alt="">
+                    <div class="gallery-page__icon">
+                      <a class="img-popup" [href]="image.url">
+                        <span class="icon-plus-symbol"></span>
+                      </a>
+                    </div>
                   </div>
-                </div></lightgallery>
-<!--              </ngx-masonry>
- -->                 
+                </div>
+              </div>
+            </ngx-masonry>
+            
+            <lightgallery
+              [settings]="settings"
+              [onBeforeSlide]="onBeforeSlide"
+              
+            >
+              <a *ngFor="let image of images" [href]="image.url" class="gallery-item" >
+                <img
+                class="img-responsive"
+                [src]="image.url" alt="Image description">
+              </a>
+            </lightgallery>
+            
               </div>
             </div>
       </section>
