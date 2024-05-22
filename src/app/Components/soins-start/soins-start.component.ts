@@ -3,6 +3,7 @@ import { soins } from "../../Shared/FackeData/soins";
 import { RouterModule } from "@angular/router";
 import { CommonModule } from "@angular/common";
 
+
 @Component({
   selector: "app-soins-start",
   standalone: true,

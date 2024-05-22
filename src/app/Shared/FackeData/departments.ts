@@ -162,7 +162,7 @@ export const departments = [
   {
     id: "6",
     delay: 500,
-    title: "Implantologie",
+    title: "Implantologie aux soins",
     subtitle: "Implantologie Permanente",
     icon: "assets/images/icon/implant.png",
     description:

@@ -137,36 +137,9 @@ export const gallery = [
   /**
    * Autre
    */
-  {
-    id: "6",
-    delay:1300,
-    home: false,
-    url: "assets/images/choose-us.png",
-    alt: "Pour quoi nous !",
-    title: "Pour quoi nous !",
-    service: "Pour quoi nous !",
-    categories: ["other"],
-  },
-  {
-    id: "6",
-    delay:1400,
-    home: false,
-    url: "assets/images/clinic.png",
-    alt: "Clinique",
-    title: "Clinique",
-    service: "Clinique",
-    categories: ["other"],
-  },
-  {
-    id: "6",
-    delay:1500,
-    home: false,
-    url: "assets/images/banner1.png",
-    alt: "AdelDental",
-    title: "AdelDental",
-    service: "AdelDental",
-    categories: ["other"],
-  },
+ 
+  
+
   {
     id: "6",
     delay:1600,
@@ -395,88 +368,14 @@ export const gallery = [
   /**
    * Materielles
    */
-  {
-    id: "6",
-    delay:3700,
-    home: false,
-    url: "assets/images/Materiels/systèmes de séparateur amalgame (2).png",
-    alt: "Systèmes de séparateur d'amalgame",
-    title: "Systèmes de séparateur d'amalgame !",
-    service: "Systèmes de séparateur d'amalgame ",
-    categories: ["Matérielle"],
-  },
-  {
-    id: "6",
-    delay:3800,
-    home: false,
-    url: "assets/images/Materiels/systèmes de séparateur amalgame.png",
-    alt: "Systèmes de séparateur d'amalgame",
-    title: "Systèmes de séparateur d'amalgame !",
-    service: "Systèmes de séparateur d'amalgame ",
-    categories: ["Matérielle"],
-  },
-  {
-    id: "6",
-    delay:3900,
-    home: false,
-    url: "assets/images/Materiels/systèmes de séparateur amalgame (1).png",
-    alt: "Systèmes de séparateur d'amalgame",
-    title: "Systèmes de séparateur d'amalgame !",
-    service: "Systèmes de séparateur d'amalgame ",
-    categories: ["Matérielle"],
-  },
-  {
-    id: "6",
-    delay:4000,
-    home: false,
-    url: "assets/images/Materiels/unité dentaire stern weber (2013).png",
-    alt: "Unité dentaire stern weber (2013)",
-    title: "Unité dentaire stern weber (2013) !",
-    service: "Unité dentaire stern weber (2013)",
-    categories: ["Matérielle"],
-  },
-  {
-    id: "6",
-    delay:4100,
-    home: false,
-    url: "assets/images/Materiels/Unités de soins dentaires T5 Master (2017).png",
-    alt: "Unités de soins dentaires T5 Master (2017)",
-    title: "Unités de soins dentaires T5 Master (2017) !",
-    service: "Unités de soins dentaires T5 Master (2017) ",
-    categories: ["Matérielle"],
-  },
 
-  {
-    id: "6",
-    delay:4200,
-    home: false,
-    url: "assets/images/Materiels/systèmes de séparateur amalgame (3).png",
-    alt: "Systèmes de séparateur d'amalgame",
-    title: "Systèmes de séparateur d'amalgame !",
-    service: "Systèmes de séparateur d'amalgame ",
-    categories: ["Matérielle"],
-  },
+  
+  
+ 
 
-  {
-    id: "6",
-    delay:4300,
-    home: false,
-    url: "assets/images/Materiels/unité dentaire Vitali SD6 (2014).png",
-    alt: "Unité dentaire Vitali SD6 (2014)",
-    title: "Unité dentaire Vitali SD6 (2014) !",
-    service: "Unité dentaire Vitali SD6 (2014) ",
-    categories: ["Matérielle"],
-  },
-  {
-    id: "6",
-    delay:4400,
-    home: false,
-    url: "assets/images/Materiels/Microscope.png",
-    alt: "Microscope",
-    title: "Microscope !",
-    service: "Microscope",
-    categories: ["Matérielle"],
-  },
+
+  
+ 
 
   /**
    * departments

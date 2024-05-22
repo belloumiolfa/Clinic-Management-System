@@ -1,43 +1,16 @@
-/* Import LightGallery styles in your global stylesheet */
-@import "lightgallery/css/lightgallery.css";
-@import "lightgallery/css/lg-zoom.css";
-@import "lightgallery/css/lg-thumbnail.css";
-@import "lightgallery/css/lg-fullscreen.css";
-@import "lightgallery/css/lg-video.css";
-@import "lightgallery/css/lg-rotate.css";
-@import "lightgallery/css/lg-share.css";
-@import "lightgallery/css/lg-pager.css";
 
-/* Custom styles for the gallery component */
-.gallery-items {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-}
 
-.gallery-page__single {
-  position: relative;
-}
 
-.gallery-page__icon {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  display: none;
-}
 
-.gallery-page__single:hover .gallery-page__icon {
-  display: block;
-}
 
-/* Override LightGallery backdrop */
-.lg-backdrop {
-  background-color: transparent !important;
-}
 
-/* LightGallery thumbnails customization */
-.lg-thumb-outer {
-  bottom: 0;
-  width: 100%;
-}
+
+
+
+
+
+
+
+
+
+

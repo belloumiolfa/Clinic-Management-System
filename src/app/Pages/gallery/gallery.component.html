@@ -31,47 +31,53 @@
             </div>
         </div>
            
-        <!--Gallery Page Start-->
         <section class="gallery-page">
           <div class="container">
             <div class="row">
-
-              <ngx-masonry
-              [options]="masonryOptions"
-              [ordered]="true"
-              id="portfolio-grid"
-              class="gallery-items columns-3"
-            >
-              <div class="col-xl-4 col-lg-6 col-md-6" *ngFor="let image of images" ngxMasonryItem>
-                <div class="gallery-page__single">
-                  <div class="gallery-page__img">
-                    <img [src]="image.url" alt="">
-                    <div class="gallery-page__icon">
-                      <a class="img-popup" [href]="image.url">
-                        <span class="icon-plus-symbol"></span>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </ngx-masonry>
             
-            <lightgallery
+                <ngx-masonry
+                [options]="masonryOptions"
+                [ordered]="true"
+                id="portfolio-grid"
+                class="gallery-items columns-3"
+                
+              >
+              <lightgallery
               [settings]="settings"
               [onBeforeSlide]="onBeforeSlide"
+              alignThumbnails="right"
+         
               
             >
-              <a *ngFor="let image of images" [href]="image.url" class="gallery-item" >
-                <img
-                class="img-responsive"
-                [src]="image.url" alt="Image description">
-              </a>
+
+            <a [href]="image.url" *ngFor="let image of images" >
+                
+                    <div class="gallery-page__single" 
+                    class="col-xl-2  col-lg-3 col-md-3" 
+                    style="margin:10px"
+                    ngxMasonryItem>
+                      <div class="gallery-page__img">
+                        <img [src]="image.url" alt=""  >
+                        <div class="gallery-page__icon">
+                          <a class="img-popup" [href]="image.url" >
+                            <span class="icon-plus-symbol"></span>
+                          </a>
+                        </div>
+                    
+                    </div>
+                  </div>
+
+
+            </a>
+              
+
             </lightgallery>
+              </ngx-masonry>
             
               </div>
+              
             </div>
       </section>
-    <!--Gallery Page End-->
+    
       </div>
 </section>
-            
