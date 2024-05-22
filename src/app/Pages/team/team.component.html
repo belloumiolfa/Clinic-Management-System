@@ -3,29 +3,29 @@
  <section class="team-page">
     <div class="container">
         <div class="row">
-            <div class="col-xl-4 col-lg-4 col-md-6 wow fadeInUp"  
-            *ngFor="let item of team"             
-            [attr.data-wow-delay]="item.delay+'ms'"
-            >
-                <!--Team One Single Start-->
-                <div class="team-one__single">
-                    <div class="team-one__img">
-                        <img [src]="item.image" alt="">
-                    </div>
-                    <div class="team-one__content">
-                        <h3 class="team-one__name"><a href="team.html">{{item.fullName}}</a></h3>
-                        <p class="team-one__sub-title">{{item.speciality}}</p>
-                        <div class="team-one__social">
-                            <a href="#"><i class="fab fa-twitter"></i></a>
-                            <a href="#"><i class="fab fa-facebook"></i></a>
-                            <a href="#"><i class="fab fa-instagram"></i></a>
-                        </div>
-                    </div>
+            <div class="col-xl-4 col-lg-4 col-md-4 wow fadeInUp"  
+                 *ngFor="let item of team"      
+                   
+                 [attr.data-wow-delay]="item.delay + 'ms'">
+              <!--Team One Single Start-->
+              <div class="team-one__single"      >
+                <div class="team-one__img">
+                  <img [src]="item.image" alt="">
                 </div>
-                <!--Team One Single End-->
+                <div class="team-one__content">
+                  <h3 class="team-one__name" ><a href="team.html">{{item.fullName}}</a></h3>
+                  <p class="team-one__sub-title">{{item.speciality}}</p>
+                  <div class="team-one__social">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                  </div>
+                </div>
+              </div>
+              <!--Team One Single End-->
             </div>
-            
-        </div>
+          </div>
+          
     </div>
 </section>
 <!--Team Page End-->

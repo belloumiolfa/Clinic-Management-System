@@ -81,6 +81,20 @@
                   </p>
                 </div>
               </li>
+
+              <li>
+                <div class="icon">
+                  <span class="icon-telephone"></span>
+                </div>
+                <div class="text">
+                  <p>
+                    <a [href]="'tel:+' + contact.phone2">{{
+                      contact.phone2
+                    }}</a>
+                  </p>
+                </div>
+              </li>
+
               <li>
                 <div class="icon">
                   <span class="icon-email"></span>
@@ -94,18 +108,7 @@
                   </p>
                 </div>
               </li>
-              <li>
-                <div class="icon">
-                  <span class="icon-email"></span>
-                </div>
-                <div class="text">
-                  <p>
-                    <a [href]="'mailto:' + contact.email1">{{
-                      contact.email1
-                    }}</a>
-                  </p>
-                </div>
-              </li>
+             
               <li>
                 <div class="icon">
                   <span class="icon-pin"></span>

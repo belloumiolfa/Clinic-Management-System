@@ -41,7 +41,7 @@ export const departments = [
     id: "4",
     delay: 200,
     title: " Buccale",
-    subtitle: "Médecine buccale",
+    subtitle: "Chirurgie buccale",
     icon: "assets/images/icon/dental-surgery.png",
     description:
       "Le traitement des affections médicales et chirurgicales liées à la cavité buccale et aux structures faciales avoisinantes.",
@@ -163,7 +163,7 @@ export const departments = [
     id: "6",
     delay: 500,
     title: "Implantologie aux soins",
-    subtitle: "Implantologie Permanente",
+    subtitle: "Implantologie",
     icon: "assets/images/icon/implant.png",
     description:
       " L’implantologie s’occupe de l’implantation permanente de dents artificielles dans la mâchoire. Ces nouvelles dents ressemblent et fonctionnent comme les vraies.",

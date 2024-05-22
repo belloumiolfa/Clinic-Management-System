@@ -25,6 +25,21 @@ export const doctors = [
       'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
   },
   {
+    id: '16',
+    delay:1500,
+    title: 'Dr.',
+    fullName: 'Andrei BOURSCHEIT ',
+    speciality: 'Implantologue',
+    image: 'assets/images/team/Andrei BOURSCHEIT.jpg',
+    email: '',
+    phone: '',
+    description:
+      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
+  },
+  
+  /*
+
+  {
     id: '8',
     delay:700,
     title: 'Dr.',
@@ -36,6 +51,10 @@ export const doctors = [
     description:
       'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
   },
+
+
+*/
+
   {
     id: '9',
     delay:800,
@@ -120,18 +139,7 @@ export const doctors = [
     description:
       'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
   },
-  {
-    id: '16',
-    delay:1500,
-    title: 'Dr.',
-    fullName: 'Andrei BOURSCHEIT ',
-    speciality: 'Implantologue',
-    image: 'assets/images/team/Andrei BOURSCHEIT.jpg',
-    email: '',
-    phone: '',
-    description:
-      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
-  },
+ 
   {
     id: '17',
     delay:1600,
@@ -148,7 +156,7 @@ export const doctors = [
     id: '1',
     delay:100,
     title: '',
-    fullName: 'Monica CACAU',
+    fullName: 'Monica',
     speciality: 'Assistante Dentaire',
     image: 'assets/images/team/Monica_CACAU.jpg',
     email: '',
@@ -160,7 +168,7 @@ export const doctors = [
     id: '2',
     delay:200,
     title: '',
-    fullName: 'Mihaela ACINTE',
+    fullName: 'Mihaela',
     speciality: 'Assistante Dentaire',
     image: 'assets/images/team/Mihaela_ACINTE.jpg',
     email: '',
@@ -172,7 +180,7 @@ export const doctors = [
     id: '3',
     delay:300,
     title: '',
-    fullName: 'Oana Raluca VOICU',
+    fullName: 'Oana Raluca',
     speciality: 'Assistante Dentaire',
     image: 'assets/images/team/Raluca.jpg',
     email: '',
@@ -196,7 +204,7 @@ export const doctors = [
     id: '5',
     delay:400,
     title: '',
-    fullName: 'Ana Simona CALIMAN',
+    fullName: 'Ana Simona',
     speciality: 'Assistante Dentaire',
     image: 'assets/images/team/Ana Simona CALIMAN.jpg',
     email: '',

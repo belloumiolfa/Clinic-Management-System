@@ -1,9 +1,8 @@
 export const contact = {
-  email1: "info@adeldental.be",
   email2: "contact@adeldental.be",
   phone1: "024 273 747",
-  phone2: "",
-  location: "Rue Fransman 48, 1020 Laken, Bruxelles",
+  phone2: "+32 485 05 13 90",
+  location: "Rue Fransman 48, 46, 1020 Laken, Bruxelles",
   socialMedia: [
     {
       label: "Facebook",
