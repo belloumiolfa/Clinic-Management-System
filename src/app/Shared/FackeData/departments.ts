@@ -3,7 +3,7 @@ export const departments = [
     id: "2",
     delay: 100,
     title: "Endodontie ",
-    subtitle: "Traitement Endodontie",
+    subtitle: "Endodontie",
     icon: "assets/images/icon/root-canal.png",
     description:
       "Se concentre sur l'étude et le traitement des affections de la pulpe dentaire et des tissus qui entourent la racine d'une dent,  la partie interne de la dent. ",
@@ -82,7 +82,7 @@ export const departments = [
     id: "3",
     delay: 300,
     title: "Orthodontie",
-    subtitle: "Traitement Orthodontie",
+    subtitle: "Orthodontie",
     icon: "assets/images/icon/braces.png",
     description:
       "L’orthodontie traite la mauvaise posture des dents et peut également être utilisée à des fins esthétiques si la personne souhaite avoir un meilleur sourire.",

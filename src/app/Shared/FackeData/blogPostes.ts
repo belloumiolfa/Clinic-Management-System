@@ -53,8 +53,8 @@ export const postes = [
     listTitle: "",
     liste: [],
     blocs: [
-      "Nous somme toujours au service de votre santé bucco-dentaire.    ",
-      "N'hesité pas à nous contacter if vous avez des question.     ",
+      "Nous sommes toujours au service de votre santé bucco-dentaire.    ",
+      "N'hésitez pas à nous contacter si vous avez des question.     ",
     ],
     tags: ["Conseils", "Processus"],
     latest: true,
@@ -79,8 +79,8 @@ export const postes = [
     listTitle: "",
     liste: [],
     blocs: [
-      "Nous somme toujours au service de votre santé bucco-dentaire.    ",
-      "N'hesité pas à nous contacter if vous avez des question.     ",
+      "Nous sommes toujours au service de votre santé bucco-dentaire.    ",
+      "N'hésitez pas à nous contacter si vous avez des question.     ",
     ],
     tags: ["Conseils", "Enfance"],
     latest: true,
@@ -127,8 +127,8 @@ export const postes = [
       "Hygiène Bucco-Dentaire Renforcée : Une attention particulière aux soins dentaires réguliers, avec un brossage minutieux et l'utilisation du fil dentaire, peut contrer les effets néfastes du stress sur la santé bucco-dentaire.   ",
     ],
     blocs: [
-      "Nous somme toujours au service de votre santé bucco-dentaire.    ",
-      "N'hesité pas à nous contacter if vous avez des question.     ",
+      "Nous sommes toujours au service de votre santé bucco-dentaire.    ",
+      "N'hésitez pas à nous contacter si vous avez des question.     ",
     ],
     tags: ["Conseils", "Processus"],
     latest: false,
