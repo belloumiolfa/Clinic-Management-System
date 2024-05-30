@@ -5,7 +5,7 @@ export const doctors = [
     delay:500,
     title: 'Dr.',
     fullName: ' Malek CHENITI',
-    speciality: 'Dentiste généraliste',
+    speciality: 'Orthodontiste',
     image: 'assets/images/team/Malek_CHENITI.jpg',
     email: '',
     phone: '',
@@ -127,18 +127,7 @@ export const doctors = [
     description:
       'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
   },
-  {
-    id: '15',
-    delay:1400,
-    title: 'Dr.',
-    fullName: 'Saifeddine MOUELHI ',
-    speciality: 'Spécialiste ODF',
-    image: 'assets/images/team/Seif_mouelhi.jpg',
-    email: '',
-    phone: '',
-    description:
-      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
-  },
+  
  
   {
     id: '17',
@@ -207,6 +196,19 @@ export const doctors = [
     fullName: 'Ana Simona',
     speciality: 'Assistante Dentaire',
     image: 'assets/images/team/Ana Simona CALIMAN.jpg',
+    email: '',
+    phone: '',
+    description:
+      'Delightful unreserved impossible few estimating men favourable see entreaties. She propriety immediate was improving. He or entranc humoured likewise moderate.',
+  },
+
+  {
+    id: '15',
+    delay:1400,
+    title: 'Dr.',
+    fullName: 'Saifeddine MOUELHI ',
+    speciality: 'Spécialiste ODF',
+    image: 'assets/images/team/Seif_mouelhi.jpg',
     email: '',
     phone: '',
     description:

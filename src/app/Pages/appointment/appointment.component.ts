@@ -32,17 +32,35 @@ export class AppointmentComponent {
   genders = ["Masculin", "Feminin", "Enfant"];
   appoinmentForm!: FormGroup;
 
-  selectedSex: any = "";
+  selectedSex=  new FormControl('');
   selectedService: string = "";
   constructor(private requests: RequestService) {}
 
-  selectSex(sex: string) {
-    this.selectedSex = sex;
+  openSex = false;
+
+  openSelectSexe() {
+    this.openSex = !this.openSex;
   }
 
-  selectService(service: string) {
-    this.selectedService = service;
+  selectSex(event: Event) {
+    const target = event.target as HTMLSelectElement;
+
+    if (target) { 
+      this.selectedSex.setValue(target.value) ;
+    }
+   
+    this.openSex = false;
+
+    
   }
+
+  selectService(event: Event) {
+    const target = event.target as HTMLSelectElement;
+    if (target) {
+      this.selectedService = target.value;
+    }
+  }
+  
 
   TODAY_STR = (dateObj: any) => {
     let x = dateObj.getUTCFullYear();
@@ -77,16 +95,15 @@ export class AppointmentComponent {
     this.openService = !open;
   }
 
-  openSex: boolean = false;
-  openSelectSexe(open: boolean) {
-    this.openSex = !open;
-  }
+
   data!: any;
 
   onSubmit(e: Event) {
+
+    console.log("data from formulaire",this.appoinmentForm.value)
     this.data = this.appoinmentForm.value;
 
-    this.data.gender = this.selectedSex;
+    this.data.gender = this.selectedSex.value;
     this.data.service = this.selectedService;
 
     // converte string date to Date

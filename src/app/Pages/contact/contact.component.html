@@ -29,6 +29,17 @@
                 placeholder="Votre Nom"
                 formControlName="name"
                 name="name"
+                [ngStyle]="{
+                  'border-color': contactForm.get('name').touched && contactForm.get('name').invalid ? 'red' : '',
+                  'background-color': contactForm.get('name').touched && contactForm.get('name').invalid ? '#ffe6e6' : '',
+                  '--placeholder-color': contactForm.get('name').touched && contactForm.get('name').invalid ? 'red' : '#aaa'
+
+                }"
+                [placeholder]="
+                contactForm.get('name').touched && contactForm.get('name').invalid
+                  ? 'Nom complet est requis'
+                  : 'Nom complet*'
+              "
               />
             </div>
           </div>
@@ -39,6 +50,17 @@
                 placeholder=" Adresse Email"
                 formControlName="email"
                 name="email"
+                [ngStyle]="{
+                  'border-color': contactForm.get('email').touched && contactForm.get('email').invalid ? 'red' : '',
+                  'background-color': contactForm.get('email').touched && contactForm.get('email').invalid ? '#ffe6e6' : '',
+                  '--placeholder-color': contactForm.get('email').touched && contactForm.get('email').invalid ? 'red' : '#aaa'
+
+                }"
+                [placeholder]="
+                contactForm.get('email').touched && contactForm.get('email').invalid
+                  ? 'Email est requis'
+                  : 'Email*'
+              "
               />
             </div>
           </div>
@@ -49,6 +71,17 @@
                 placeholder="Téléphone"
                 formControlName="phone"
                 name="phone"
+                [ngStyle]="{
+                  'border-color': contactForm.get('phone').touched && contactForm.get('phone').invalid ? 'red' : '',
+                  'background-color': contactForm.get('phone').touched && contactForm.get('phone').invalid ? '#ffe6e6' : '',
+                  '--placeholder-color': contactForm.get('phone').touched && contactForm.get('phone').invalid ? 'red' : '#aaa'
+
+                }"
+                [placeholder]="
+                contactForm.get('phone').touched && contactForm.get('phone').invalid
+                  ? 'Téléphone est requis'
+                  : 'Téléphone*'
+              "
               />
             </div>
           </div>
@@ -56,9 +89,20 @@
             <div class="contact-form__input-box">
               <input
                 type="text"
-                placeholder="Subjet"
+                placeholder="Sujet"
                 formControlName="subject"
                 name="subject"
+                [ngStyle]="{
+                  'border-color': contactForm.get('subject').touched && contactForm.get('subject').invalid ? 'red' : '',
+                  'background-color': contactForm.get('subject').touched && contactForm.get('subject').invalid ? '#ffe6e6' : '',
+                  '--placeholder-color': contactForm.get('subject').touched && contactForm.get('subject').invalid ? 'red' : '#aaa'
+
+                }"
+                [placeholder]="
+                contactForm.get('subject').touched && contactForm.get('subject').invalid
+                  ? 'Sujet est requis'
+                  : 'Sujet*'
+              "
               />
             </div>
           </div>

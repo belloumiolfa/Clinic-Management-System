@@ -7029,7 +7029,7 @@ ul {
 .services-one__single-inner {
   position: relative;
   display: block;
-  padding: 58px 64px 51px;
+  padding: 58px 40px 51px;
   overflow: hidden;
   transition-delay: 0.1s;
   transition-timing-function: ease-in-out;

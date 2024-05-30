@@ -104,7 +104,7 @@ export const soins = [
     id: "4",
     delay:400,
     title: "Appareillage orthodontique fixe et gouttières",
-    subtitle: "Appareillage  orhthodentique",
+    subtitle: "Appareillage Orthodontique",
     description:
       "Solutions orthodontiques avancées pour un sourire aligné, mettant l'accent sur le confort du patient et des résultats remarquables.",
     lightIcon: "assets/images/icon/light/braces.png",

@@ -186,3 +186,19 @@
 .no-csspointerevents .nice-select.open .list {
   display: block;
 }
+
+
+select.nice-select.wide {
+  height: 60px;
+  width: 100%;
+  border: none;
+  background-color: var(--qrowd-extra);
+  padding-left: 30px;
+  padding-right: 30px;
+  outline: none;
+  font-size: 14px;
+  color: var(--qrowd-gray);
+  display: block;
+  font-weight: 500;
+  margin-bottom: 20px;
+}

@@ -62,104 +62,54 @@
             </div>
           </div>
           <div class="col-xl-6">
-            <div
-              (click)="openSelectSexe(openSex)"
-              [class]="openSex ? 'nice-select wide open' : 'nice-select wide'"
-              tabindex="0"
-              style="
-                height: 60px;
-                width: 100%;
-                border: none;
-                background-color: var(--qrowd-extra);
-                padding-left: 30px;
-                padding-right: 30px;
-                outline: none;
-                font-size: 14px;
-                color: var(--qrowd-gray);
-                display: block;
-                font-weight: 500;
-                margin-bottom: 20px;
-              "
-            >
-              <!--  <ng-container *ngIf="selectedSex === ''; else elseTemplate">
-                <span class="current">Sexe</span>
-              </ng-container>
-              <ng-template #elseTemplate>
-                <span class="current">{{ selectedSex }}</span>
-              </ng-template> -->
-              <span class="current">Sexe</span>
-
-              <ul
-                class="list"
-                [style]="openSex ? 'display: block' : 'display: none'"
-              >
-                <li
-                  [attr.data-value]="selectedSex"
-                  [attr.data-display]="selectedSex"
-                  class="option selected focus"
-                >
-                  {{ selectedSex }}
-                </li>
-                <li
-                  class="option"
-                  *ngFor="let item of genders"
-                  (click)="selectSex(item)"
-                >
-                  {{ item }}
-                </li>
-              </ul>
-            </div>
+            <select
+            (change)="selectSex($event)"
+            class="nice-select wide"
+            [class.open]="openSex"
+            style="
+              height: 60px;
+              width: 100%;
+              border: none;
+              background-color: var(--qrowd-extra);
+              padding-left: 30px;
+              padding-right: 30px;
+              outline: none;
+              font-size: 14px;
+              color: var(--qrowd-gray);
+              display: block;
+              font-weight: 500;
+              margin-bottom: 20px;
+            "
+          >
+            <option value="" disabled selected hidden>Sélectionnez le sexe</option>
+            <option *ngFor="let item of genders" [value]="item">{{ item }}</option>
+          </select>
+          
           </div>
           <div class="col-xl-6">
-            <div
-              (click)="openSelectService(openService)"
-              [class]="
-                openService ? 'nice-select wide open' : 'nice-select wide'
-              "
-              tabindex="0"
-              style="
-                height: 60px;
-                width: 100%;
-                border: none;
-                background-color: var(--qrowd-extra);
-                padding-left: 30px;
-                padding-right: 30px;
-                outline: none;
-                font-size: 14px;
-                color: var(--qrowd-gray);
-                display: block;
-                font-weight: 500;
-                margin-bottom: 20px;
-              "
-            >
-              <!-- <ng-container *ngIf="selectedService === ''; else elseTemplate">
-                <span class="current">Services</span>
-              </ng-container>
-              <ng-template #elseTemplate>
-                <span class="current">{{ selectedService }}</span>
-              </ng-template> -->
-              <span class="current">Services</span>
-
-              <ul
-                class="list"
-                [style]="openService ? 'display: block' : 'display: none'"
-              >
-                <li
-                  [attr.data-value]="selectedService"
-                  [attr.data-display]="selectedService"
-                  class="option selected focus"
-                >
-                  {{ selectedService }}
-                </li>
-                <li
-                  class="option"
-                  *ngFor="let item of departments"
-                  (click)="selectService(item.title)"
-                >
-                  {{ item.title }}
-                </li>
-              </ul>
-            </div>
+            <select
+            (change)="selectService($event)"
+            class="nice-select wide"
+            [class.open]="openService"
+            style="
+              height: 60px;
+              width: 100%;
+              border: none;
+              background-color: var(--qrowd-extra);
+              padding-left: 30px;
+              padding-right: 30px;
+              outline: none;
+              font-size: 14px;
+              color: var(--qrowd-gray);
+              display: block;
+              font-weight: 500;
+              margin-bottom: 20px;
+            "
+          >
+            <option value="" disabled selected hidden>Sélectionnez le service</option>
+            <option *ngFor="let item of departments" [value]="item.title">{{ item.title }}</option>
+          </select>
+          
           </div>
         </div>
         <div class="row">
