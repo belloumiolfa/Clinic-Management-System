@@ -1,9 +1,6 @@
 <!--soins One Start-->
 <section class="services-one">
-  <div
-    class="services-one-shape-1 float-bob-x"
-    style="background-image: url(assets/images/shapes/services-one-shape-1.png)"
-  ></div>
+  <div class="services-one-shape-1 float-bob-x"></div>
   <div class="container">
     <div class="section-title text-center">
       <span class="section-title__tagline">Service que nous offrons </span>
@@ -12,15 +9,13 @@
         pour vous
       </h2>
     </div>
-    <div class="row" >
+    <div class="row">
       <!--Services One Single Start-->
       <div
-
-      
         *ngFor="let item of soins"
         class="col-xl-4 col-lg-6 col-md-6 wow fadeInUp"
         [attr.data-wow-delay]="item.delay + 'ms'"
-        style="margin-top: 20px ;"
+        style="margin-top: 20px"
       >
         <div class="services-one__single">
           <div class="services-one__single-inner">

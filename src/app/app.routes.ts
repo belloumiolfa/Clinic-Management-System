@@ -15,7 +15,6 @@ import { GalleryComponent } from "./Pages/gallery/gallery.component";
 import { SoinsComponent } from "./Pages/soins/soins.component";
 export const routes: Routes = [
   {
-    
     path: "",
     component: LayoutComponent,
    
